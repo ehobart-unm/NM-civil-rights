@@ -100,7 +100,17 @@ When the United States government decided to test the atomic bomb, which was the
         class="timeline-image">
 
       <p class="timeline-image-caption">
-        Photo courtesy of the Trinity Downwinders Website: https://www.trinitydownwinders.com/.
+        Photo courtesy of the Trinity Downwinders Website: https://www.trinitydownwinders.com/. </p>
+        
+<div class="story-box">
+
+<h3>Tina Cordova</h3>
+
+<p>
+Tina Cordova leads the effort for environmental justice needed because of the Trinity site test.  She advocates the cause anywhere she can; she has spoken at the United Nations, and has met with multiple members of the U.S. Congress to fight for the justice that will allow the impacted people to get health care that they need.
+</p>
+
+</div>
     </div>
   </article>
 
