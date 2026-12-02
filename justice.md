@@ -100,7 +100,7 @@ When the United States government decided to test the atomic bomb, which was the
         class="timeline-image">
 
       <p class="timeline-image-caption">
-        Photo courtesy of the Trinity Downwinders Website: [WWII museum: https://www.nationalww2museum.org/war/articles/trinity-why-it-really-mattered](https://www.trinitydownwinders.com/).
+        Photo courtesy of the Trinity Downwinders Website: https://www.trinitydownwinders.com/.
     </div>
   </article>
 
