@@ -44,7 +44,7 @@ His major concerns, as outlined in the complaint he filed were:
   <li></li>
 
 </ul>
-<img src="/assets/images/prison.jpg" alt="Floor Plan of the Old Main prison">
+<img src="/assets/images/prison.png" alt="Floor Plan of the Old Main prison">
 </div>
 
 ---
