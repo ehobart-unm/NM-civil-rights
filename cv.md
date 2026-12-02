@@ -14,8 +14,16 @@ thumbnail-zoom: 1.3
 Events leading up to the riot
 
 
-_Duran v. Apodaca_ (1977):  Dwight Duran, an inmate filed a class-action civil rights lawsuit (Duran v. Apodaca) challenging the unconstitutional overcrowding, filth, lack of medical care, and brutality at the Penitentiary of New Mexico. The ACLU's National Prison Project joined the case in 1978
-
+_Duran v. Apodaca_ (1977):  Dwight Duran, an inmate filed a class-action civil rights lawsuit (Duran v. Apodaca) challenging the unconstitutional actions at the Penitentiary of New Mexico. The ACLU's National Prison Project joined the case in 1978
+In his complaint, Duran listed a number of concerns he had that he felt were Civil Rights Violations:
+<ul>
+  <li>Overcrowding in the living space - the complaint alleged that over 1,000 inmates were housed at the Santa Fe Penitentary</li>
+  <li>Food provided was nutritionally deficient and it was prepared in unsanitary conditions</li>
+  <li>Physical attacks on prisoners were 'commonplace' (using Duran's words)</li>
+  <li>Staffing was inadequate and insufficiently trained</li>
+  <li>Visitation and correspondence policies are unnecessarily harsh and restrictive, thus cutting off ties to friends and family</li>
+  
+</ul>
 ---
 
 ## The "Old Main" prison
