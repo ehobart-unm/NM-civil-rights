@@ -91,10 +91,11 @@ When the United States government decided to test the atomic bomb, which was the
       <span class="timeline-marker"></span>
     </div>
     <div class="timeline-content">
-      <h3>Founding of the Tularosa Downwinders Organization</h3>
+      <h3>Founding of the Tularosa Downwinders Organization
+      Tularosa, New Mexico</h3>
       <p>Tina Cordova and Fred Tyler founded the downwinders to aid people impacted by the Trinity test</p>
       <img
-        src="{{ '/assets/images/tcordova.jpg' | relative_url }}"
+        src="{{ '/assets/images/Tcordova.jpg' | relative_url }}"
         alt="Tina Cordova - one of the founders of the Tularosa Downwinders"
         class="timeline-image">
 
