@@ -44,11 +44,11 @@ His major concerns, as outlined in the complaint he filed were:
   <li>The prison was originally built in 1956 to replace the 1885 territorial prison. It was not expanded prior to Duran's arrival in 1976.</li>
   <li>In February 1980, the prison had a capacity of 850 prisoners, but it housed 1,100.</li>
 </ul>
-
 <img
   src="{{ '/assets/Prison.png' | relative_url }}"
   alt="Floor plan of the Old Main prison"
-  class="timeline-image">
+  class="timeline-image" 
+  style="width: 100%; max-width: 900px; height: auto;">>
 
 <p class="timeline-image-caption">
   Floor plan of the Old Main prison. Image courtesy of the
