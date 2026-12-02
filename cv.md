@@ -37,29 +37,29 @@ His major concerns, as outlined in the complaint he filed were:
 ---
 
 ## The "Old Main" prison
-<div class = "story-box">
+
+<div class="story-box">
+
 <ul>
-  <li>The prison was originally built in 1956 to replace the 1885 territorial prison.  It was not expanded prior to Duran's arrival in 1976.</li>
-  <li>In February 1980, the prison had a capacity of 850 prisoners, but it housed 1100</li>
-  <li></li>
-
+  <li>The prison was originally built in 1956 to replace the 1885 territorial prison. It was not expanded prior to Duran's arrival in 1976.</li>
+  <li>In February 1980, the prison had a capacity of 850 prisoners, but it housed 1,100.</li>
 </ul>
- <img
-    src="{{ '/assets/images/prison.png' | relative_url }}"
-    alt="Image of the prison floor plan"
-    class="timeline-image">
-
-  <p class="timeline-image-caption">
-    Photo courtesy of the NM Department of Corrections: https://www.cd.nm.gov/divisions/corrections-industries/corrections-industries-contact-us/old-main-photos/.
-  </p>
-
-
 
 <img
-    src="{{ '/assets/images/prison.png' | relative_url }}"
-Floor plan of the old main prison
-</ul>
+  src="{{ '/assets/images/prison.png' | relative_url }}"
+  alt="Floor plan of the Old Main prison"
+  class="timeline-image">
+
+<p class="timeline-image-caption">
+  Floor plan of the Old Main prison. Image courtesy of the
+  <a href="https://www.cd.nm.gov/divisions/corrections-industries/corrections-industries-contact-us/old-main-photos/"
+     target="_blank" rel="noopener noreferrer">
+    New Mexico Department of Corrections
+  </a>.
+</p>
+
 </div>
+
 
 
 ---
