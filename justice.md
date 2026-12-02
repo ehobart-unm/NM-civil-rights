@@ -85,7 +85,7 @@ When the United States government decided to test the atomic bomb, which was the
 
   <article class="timeline-event">
     <time class="timeline-date" datetime="2005">
-      1965
+      2005 - New Mexico
     </time>
     <div class="timeline-connector">
       <span class="timeline-marker"></span>
@@ -107,7 +107,7 @@ When the United States government decided to test the atomic bomb, which was the
 <h3>Tina Cordova</h3>
 
 <p>
-Tina Cordova leads the effort for environmental justice needed because of the Trinity site test.  She advocates the cause anywhere she can; she has spoken at the United Nations, and has met with multiple members of the U.S. Congress to fight for the justice that will allow the impacted people to get health care that they need.
+Tina Cordova leads the effort for environmental justice needed because of the Trinity site test.  She advocates the cause anywhere she can; she has spoken at the United Nations, and has met with multiple members of the U.S. Congress, such as Senator Ben Lujan and Representative Melanie Stansbury, to fight for the justice that will allow the impacted people to get health care that they need.
 </p>
 
 </div>
