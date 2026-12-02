@@ -46,7 +46,7 @@ His major concerns, as outlined in the complaint he filed were:
 </ul>
 
 <img
-  src="{{ '/assets/images/prison.png' | relative_url }}"
+  src="{{ '/assets/images/Prison.png' | relative_url }}"
   alt="Floor plan of the Old Main prison"
   class="timeline-image">
 
