@@ -84,15 +84,22 @@ When the United States government decided to test the atomic bomb, which was the
   </article>
 
   <article class="timeline-event">
-    <time class="timeline-date" datetime="1965">
+    <time class="timeline-date" datetime="2005">
       1965
     </time>
     <div class="timeline-connector">
       <span class="timeline-marker"></span>
     </div>
     <div class="timeline-content">
-      <h3>Second Historical Event</h3>
-      <p>Description of the event goes here.</p>
+      <h3>Founding of the Tularosa Downwinders Organization</h3>
+      <p>Tina Cordova and Fred Tyler founded the downwinders to aid people impacted by the Trinity test</p>
+      <img
+        src="{{ '/assets/images/tcordova.jpg' | relative_url }}"
+        alt="Tina Cordova - one of the founders of the Tularosa Downwinders"
+        class="timeline-image">
+
+      <p class="timeline-image-caption">
+        Photo courtesy of the WWII museum: https://www.nationalww2museum.org/war/articles/trinity-why-it-really-mattered.
     </div>
   </article>
 
