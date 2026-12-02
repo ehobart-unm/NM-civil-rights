@@ -43,7 +43,7 @@ Nuclear Environmental Justice for New Mexicans
 
 
 
-## Historical Timeline
+## Historical Timeline - Nuclear Justice
 
 
 
@@ -98,5 +98,21 @@ When the United States government decided to test the atomic bomb, which was the
 
 </div>
 
+<h3>References</h3>
 
+<p>
+  Trinity photograph from IEEE:
+  <a href="https://spectrum.ieee.org/trinity-nuclear-test"
+     target="_blank" rel="noopener noreferrer">
+    Seyl, Emily. “Striking New Views of the First Atomic Bomb Test: Forgotten Photos of the Trinity Detonation Show the Immensity of the Project.” <em>IEEE Spectrum</em>, May 15, 2026.
+  </a>
+</p>
+
+<p>
+  Tularosa Downwinders:
+  <a href="https://www.trinitydownwinders.com/"
+     target="_blank" rel="noopener noreferrer">
+    Tularosa Downwinders
+  </a>
+</p>
 ---
