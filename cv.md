@@ -44,10 +44,23 @@ His major concerns, as outlined in the complaint he filed were:
   <li></li>
 
 </ul>
+ <img
+    src="{{ '/assets/images/prison.png' | relative_url }}"
+    alt="Image of the prison floor plan"
+    class="timeline-image">
+
+  <p class="timeline-image-caption">
+    Photo courtesy of the NM Department of Corrections: https://www.cd.nm.gov/divisions/corrections-industries/corrections-industries-contact-us/old-main-photos/.
+  </p>
+
+
+
 <img
     src="{{ '/assets/images/prison.png' | relative_url }}"
 Floor plan of the old main prison
+</ul>
 </div>
+
 
 ---
 
