@@ -25,9 +25,6 @@ _Duran v. Apodaca_ (1977):  Dwight Duran, an inmate filed a class-action civil r
 ## Dwight Duran's complaints
 <div class="story-box">
 
-
-</div>
-
 Duran was serving a four-year sentence for passing a $35 bad check when he decided to file his complaint.
 He had trained himself as a constitutional lawyer prior to submitting his handwritten request to sue the department of corrections
 His major concerns, as outlined in the complaint he filed were:
@@ -86,7 +83,8 @@ The partial consent decree was filed on April 18,1979.  Both Duran and the state
 <h3>References</h3>
 
 <p>
-1979 Partial consent decree in the case, retrieved from
+Behnken, Brian D. <i>Brown and Blue</i>. University of North Carolina Press, 2025.
+  1979 Partial consent decree in the case, retrieved from
 <a href="https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/4137.pdf">the original PDF</a>.
 </p>
 <p>Final consent decree in the case, retrieved from <a> href = "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/4180.pdf" </a> </p>
