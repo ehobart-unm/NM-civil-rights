@@ -125,45 +125,52 @@
   }
 }
 
+
 /* ==========================================
    ALIGNMENT OF HORIZONTAL TIMELINE EVENTS
    ========================================== */
 
-/* Give all dates the same vertical space */
+/* Align dates and timeline markers */
 
 .timeline-date {
-  min-height: 2.5em;
+  height: 3.5em;
   line-height: 1.25;
   box-sizing: border-box;
 }
 
-/* Give event headings consistent height */
+/* Give headings a consistent height */
 
 .timeline-content > h3 {
-  min-height: 3.6em;
+  height: 3.6em;
   line-height: 1.2;
   box-sizing: border-box;
+  overflow: hidden;
 }
 
 /* Reserve equal space for introductory descriptions */
 
 .timeline-content > p:not(.timeline-image-caption) {
-  min-height: 8em;
+  height: 8em;
   box-sizing: border-box;
+  overflow: hidden;
 }
 
-/* Keep photograph dimensions consistent */
+/* Keep photographs consistently sized */
 
 .timeline-image {
-  height: 150px;
+  display: block;
   width: 100%;
+  height: 150px;
   object-fit: contain;
+  object-position: center;
 }
 
-/* Reserve equal space for photograph captions */
+/* Align photograph captions */
 
 .timeline-content > .timeline-image-caption {
-  min-height: 2.8em;
+  height: 2.8em;
   box-sizing: border-box;
+  overflow-wrap: anywhere;
+  overflow: hidden;
 }
 
