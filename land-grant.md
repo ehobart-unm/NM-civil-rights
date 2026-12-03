@@ -2,6 +2,7 @@
 title: Land Grant Movement
 layout: base
 date: 2025-09-30
+permalink: /land-grant/
 homepage: TRUE
 position: 1
 summary: The Land Grant movement in New Mexico is best exemplified by Reies Lopez Tijerina, who championed restoration of the original Spanish/Mexican land grants to the community.  He believed that the people should own the land communally rather than it being sold off as individual plots.
