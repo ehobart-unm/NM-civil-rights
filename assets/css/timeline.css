@@ -121,7 +121,7 @@
 
 .historical-timeline .timeline-event {
   display: grid;
-  grid-template-rows: 4em 23px auto;
+  grid-template-rows: 4em 48px auto;
 }
 
 .historical-timeline .timeline-date {
@@ -141,7 +141,7 @@
 .historical-timeline .timeline-content {
   display: grid;
   grid-template-rows: 4.2em 8em 150px 2.8em auto;
-  padding-top: 20px;
+  padding-top: 10px;
 }
 
 .historical-timeline .timeline-content > h3 {
