@@ -369,8 +369,11 @@ Environmental Justice in New Mexico
       class="timeline-image">
 
     <p class="timeline-image-caption">
-      Mario Atencio files a lawsuit against the state of New Mexico
-      regarding air quality and pollution.
+      Photograph courtesy of
+      <a href="https://www.hcn.org/articles/western-climate-litigants-keep-fighting/"
+         target="_blank" rel="noopener noreferrer">
+        High Country News
+      </a>.
     </p>
 
     <div class="story-box">
@@ -453,10 +456,10 @@ Environmental Justice in New Mexico
       Read the article.
     </a>
   </p></div><div class="page-navigation">
-  <a href="{{ '/educator-rights/' | relative_url }}">
+  <a href="{{ '/educator-rights/' | relative_url }}" class="next-page-button">
     &larr; Previous Page: Educator Rights
   </a>
-  <a href="{{ '/prisoner-rights/' | relative_url }}">
+  <a href="{{ '/prisoner-rights/' | relative_url }}" class="next-page-button">
     Next Page: Prisoner Rights &rarr;
   </a>
 </div>
