@@ -222,7 +222,9 @@
 
 .page-navigation {
   display: flex;
-  justify-content: flex-end;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 15px;
   margin: 40px 0;
 }
 
