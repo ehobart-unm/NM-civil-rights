@@ -204,5 +204,14 @@
   .nm-flag {
     justify-self: center;
     max-width: 220px;
-  }
+}
+}
+
+/* Prevent timeline captions from overflowing into adjacent columns */
+
+.timeline-image-caption {
+  overflow-wrap: anywhere;
+  word-break: normal;
+  max-width: 100%;
+  box-sizing: border-box;
 }
