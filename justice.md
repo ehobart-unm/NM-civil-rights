@@ -10,9 +10,6 @@ thumbnail: /assets/images/trinity.jpg
 ---
 
 
-
-
-
 ---
 
 Nuclear Environmental Justice for New Mexicans
@@ -49,7 +46,7 @@ Nuclear Environmental Justice for New Mexicans
 <div class="historical-timeline">
 
   <article class="timeline-event">
-    <time class="timeline-date" datetime="July 16, 1945">
+<time class="timeline-date" datetime="1945-07-16">
       July 16, 1945 5:46am Mountain War Time
     </time>
     <div class="timeline-connector">
@@ -124,24 +121,79 @@ Tina Cordova leads the effort for environmental justice needed because of the Tr
 </div>
     </div>
   </article>
+  <!-- Senator Ben Ray Luján / RECA, 2025 -->
+  <article class="timeline-event">
 
+    <time class="timeline-date" datetime="2025">
+      2025
+    </time>
+
+    <div class="timeline-connector">
+      <span class="timeline-marker"></span>
+    </div>
+
+    <div class="timeline-content">
+
+      <h3>Passage of the RECA Act</h3>
+
+      <p>
+        Congress passed legislation reauthorizing and expanding the
+        Radiation Exposure Compensation Act in 2025.
+      </p>
+
+      <img
+        src="{{ '/assets/images/Lujan.jpg' | relative_url }}"
+        alt="Senator Ben Ray Luján of New Mexico"
+        class="timeline-image">
+
+      <p class="timeline-image-caption">
+        Senator Ben Ray Luján (D-NM). Photo courtesy of
+        <a href="https://psr.org/democrat-and-republican-lawmakers-join-forces-to-say-expand-the-radiation-exposure-compensation-act/"
+           target="_blank" rel="noopener noreferrer">
+          Physicians for Social Responsibility
+        </a>.
+      </p>
+
+      <div class="story-box">
+
+        <h3>Senator Ben Ray Luján and RECA</h3>
+
+        <!-- Add story text here. -->
+
+      </div>
+
+    </div>
+  </article>
 </div>
 
-<h3>References</h3>
+<div class="references">
 
-<p>
-  Trinity photograph from IEEE:
-  <a href="https://spectrum.ieee.org/trinity-nuclear-test"
-     target="_blank" rel="noopener noreferrer">
-    Seyl, Emily. “Striking New Views of the First Atomic Bomb Test: Forgotten Photos of the Trinity Detonation Show the Immensity of the Project.” <em>IEEE Spectrum</em>, May 15, 2026.
-  </a>
-</p>
+  <strong>References</strong>
 
-<p>
-  Tularosa Downwinders:
-  <a href="https://www.trinitydownwinders.com/"
-     target="_blank" rel="noopener noreferrer">
-    Tularosa Downwinders
-  </a>
-</p>
----
+  <p>
+    Seyl, Emily. “Striking New Views of the First Atomic Bomb Test:
+    Forgotten Photos of the Trinity Detonation Show the Immensity
+    of the Project.” <em>IEEE Spectrum</em>, May 15, 2026.
+    <a href="https://spectrum.ieee.org/trinity-nuclear-test"
+       target="_blank" rel="noopener noreferrer">
+      Trinity nuclear test photographs.
+    </a>
+  </p>
+
+  <p>
+    Tularosa Basin Downwinders Consortium.
+    <a href="https://www.trinitydownwinders.com/"
+       target="_blank" rel="noopener noreferrer">
+      Tularosa Downwinders.
+    </a>
+  </p>
+
+  <p>
+    Physicians for Social Responsibility.
+    <a href="https://psr.org/democrat-and-republican-lawmakers-join-forces-to-say-expand-the-radiation-exposure-compensation-act/"
+       target="_blank" rel="noopener noreferrer">
+      Democrat and Republican lawmakers join forces to say expand the Radiation Exposure Compensation Act.
+    </a>
+  </p>
+
+</div>
