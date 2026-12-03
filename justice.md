@@ -7,8 +7,7 @@ homepage: TRUE
 position: 3
 summary: New Mexico residents have been subjected to many forms of environmental injustice, but this page will tell stories of perseverance and grit as New Mexicans have fought to make their home a safer and better place to live.
 thumbnail: /assets/images/trinity.jpg
----title: Environmental Justice
-
+---
 
 {% include images/figure.html
 class="left"
