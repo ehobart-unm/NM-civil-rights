@@ -22,7 +22,7 @@ New Mexico has a very diverse history - the first people to reside in what we no
 <li>The first permanent settlement by the Spanish was in 1598 when Juan de Oñate established the first Spanish settlement at San Juan de los Caballeros (near present-day Española) </li>
 </p>
 <p>
-Because of this multi-ethnic diversity, New Mexicans have also been subjected to unequal treatment through the years.  This website is intended to provide an initial foray into their story. Click on any of the tiles below to immerse yourself in the story of New Mexico Civil Rights (Derechos civiles en Nuevo Mexico)</p>
+Because of this multi-ethnic diversity, New Mexicans have also been subjected to unequal treatment through the years.  This website is intended to provide an initial view into their story, often looking at how people used the court system to enforce their civil rights. Click on any of the tiles below to immerse yourself in the story of New Mexico Civil Rights (Derechos civiles en Nuevo Mexico)</p>
 </div>
 <img
   class="nm-flag"
@@ -42,3 +42,9 @@ Because of this multi-ethnic diversity, New Mexicans have also been subjected to
 {% include cards/card-stack.html cards = essays %}
 References
 https://www.dws.nm.gov/Portals/0/DM/LMI/NM_Data_Focus_Hispanic_Latino_Ethnicity.pdf
+
+<div class="page-navigation">
+  <a href="{{ '/land-grant/' | relative_url }}" class="next-page-button">
+    Next Page: The Land Grant Movement →
+  </a>
+</div>
