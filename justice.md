@@ -8,317 +8,360 @@ position: 3
 summary: New Mexico residents have been subjected to many forms of environmental injustice, but this page will tell stories of perseverance and grit as New Mexicans have fought to make their home a safer and better place to live.
 thumbnail: /assets/images/trinity.jpg
 ---
-
+<h3>The New Mexico environment is home to over 2 million people, and these advocates work to make sure it stays as clean and healthy as possible for people and wildlife.</h3>
+Nuclear Armageddon?
 {% include images/figure.html
 class="left"
 width="45%"
 caption="The Trinity site .016 seconds after detonation. Photograph courtesy of IEEE Spectrum."
 image-path="/assets/images/mushroom.jpg"
 %}
-
 Environmental Justice in New Mexico
 <div class="story-box">
   <h3>Environmental Justice Needs in New Mexico</h3>
-  <ul>
-    <li>Radioactive fallout from the first nuclear bomb explosion in the world.</li>
-    <li>Clean Water in New Mexico.</li>
-    <li>Clean Air in New Mexico.</li>
-    <li>Nuclear Waste Storage Site in New Mexico.</li>
+  <ul style="list-style: none; padding-left: 0; margin: 0;">
+    <li style="display: flex; align-items: center; gap: 14px; margin: 14px 0;">
+      <svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" style="flex: 0 0 34px; color: var(--sage);" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="24" cy="24" r="4" />
+        <path d="M22 19 C17 13 17 7 24 5 C31 7 31 13 26 19 Z" />
+        <path d="M20 26 C12 25 7 28 9 35 C15 40 20 36 23 29 Z" />
+        <path d="M28 26 C36 25 41 28 39 35 C33 40 28 36 25 29 Z" />
+      </svg>
+      <span>Radioactive fallout from the first nuclear bomb explosion in the world.</span>
+    </li>
+    <li style="display: flex; align-items: center; gap: 14px; margin: 14px 0;">
+      <svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" style="flex: 0 0 34px; color: var(--sage);" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M24 5 C19 13 10 22 10 30 a14 14 0 0 0 28 0 C38 22 29 13 24 5 Z" />
+        <path d="M17 31 C18 36 21 38 25 39" />
+      </svg>
+      <span>Clean Water in New Mexico.</span>
+    </li>
+    <li style="display: flex; align-items: center; gap: 14px; margin: 14px 0;">
+      <svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" style="flex: 0 0 34px; color: var(--sage);" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 17 H27 C34 17 34 8 28 8 C25 8 23 10 23 12" />
+        <path d="M5 25 H38 C44 25 44 34 38 34 C35 34 33 32 33 30" />
+        <path d="M5 33 H19" />
+      </svg>
+      <span>Clean Air in New Mexico.</span>
+    </li>
+    <li style="display: flex; align-items: center; gap: 14px; margin: 14px 0;">
+      <svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" style="flex: 0 0 34px; color: var(--sage);" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M13 13 H35 L39 20 V38 H9 V20 Z" />
+        <path d="M9 20 H39 M16 13 L19 20 M32 13 L29 20" />
+        <path d="M24 24 L27 29 H21 Z M24 29 V33" />
+      </svg>
+      <span>Nuclear Waste Storage Site in New Mexico.</span>
+    </li>
   </ul>
-</div><!-- NUCLEAR ENVIRONMENTAL JUSTICE --><div class="justice-unit">
+</div>
+<!-- NUCLEAR ENVIRONMENTAL JUSTICE -->
+<div class="justice-unit">
   <h2>Nuclear Environmental Justice</h2>
-  <h3>Historical Timeline</h3>  <div class="historical-timeline"><!-- Trinity Test, 1945 -->
-<article class="timeline-event">
+  <h3>Historical Timeline</h3>
+<div class="historical-timeline">
+    <!-- Trinity Test, 1945 -->
+    <article class="timeline-event">
 
-  <time class="timeline-date" datetime="1945-07-16">
-    July 16, 1945 — 5:46 a.m. Mountain War Time
-  </time>
+      <time class="timeline-date" datetime="1945-07-16">
+        July 16, 1945 — 5:46 a.m. Mountain War Time
+      </time>
 
-  <div class="timeline-connector">
-    <span class="timeline-marker"></span>
-  </div>
+      <div class="timeline-connector">
+        <span class="timeline-marker"></span>
+      </div>
 
-  <div class="timeline-content">
+      <div class="timeline-content">
 
-    <h3>The World Enters the Nuclear Age</h3>
-    <p>Photo of the atomic bomb explosion at the Trinity site.</p>
+        <h3>The World Enters the Nuclear Age</h3>
+        <p>Photo of the atomic bomb explosion at the Trinity site.</p>
 
-    <img
-      src="{{ '/assets/images/trinity2.jpg' | relative_url }}"
-      alt="The Trinity nuclear test explosion in New Mexico, July 16, 1945"
-      class="timeline-image">
+        <img
+          src="{{ '/assets/images/trinity2.jpg' | relative_url }}"
+          alt="The Trinity nuclear test explosion in New Mexico, July 16, 1945"
+          class="timeline-image">
 
-    <p class="timeline-image-caption">
-      Photo courtesy of the
-      <a href="https://www.nationalww2museum.org/war/articles/trinity-why-it-really-mattered"
-         target="_blank" rel="noopener noreferrer">
-        National WWII Museum
-      </a>.
-    </p>
+        <p class="timeline-image-caption">
+          Photo courtesy of the
+          <a href="https://www.nationalww2museum.org/war/articles/trinity-why-it-really-mattered"
+             target="_blank" rel="noopener noreferrer">
+            National WWII Museum
+          </a>.
+        </p>
 
-    <div class="story-box">
-      <h3>Why New Mexicans Need Nuclear Justice</h3>
-      <p>
-        When the United States government decided to test the atomic bomb,
-        which was the product of the Manhattan Project, they chose to test
-        it in a sparsely populated section of central New Mexico.
-        Unfortunately, they did not inform any of the residents of the
-        impending test or ways to protect themselves. Consequently, the
-        people in the area were still at home when the bomb exploded the
-        morning of July 16, 1945.
-      </p>
-    </div>
+        <div class="story-box">
+          <h3>Why New Mexicans Need Nuclear Justice</h3>
+          <p>
+            When the United States government decided to test the atomic bomb,
+            which was the product of the Manhattan Project, they chose to test
+            it in a sparsely populated section of central New Mexico.
+            Unfortunately, they did not inform any of the residents of the
+            impending test or ways to protect themselves. Consequently, the
+            people in the area were still at home when the bomb exploded the
+            morning of July 16, 1945.
+          </p>
+        </div>
 
-  </div>
-</article>
+      </div>
+    </article>
 
-<!-- Tularosa Basin Downwinders Consortium, 2005 -->
-<article class="timeline-event">
+    <!-- Tularosa Basin Downwinders Consortium, 2005 -->
+    <article class="timeline-event">
 
-  <time class="timeline-date" datetime="2005">
-    2005 — New Mexico
-  </time>
+      <time class="timeline-date" datetime="2005">
+        2005 — New Mexico
+      </time>
 
-  <div class="timeline-connector">
-    <span class="timeline-marker"></span>
-  </div>
+      <div class="timeline-connector">
+        <span class="timeline-marker"></span>
+      </div>
 
-  <div class="timeline-content">
+      <div class="timeline-content">
 
-    <h3>Founding of the Tularosa Basin Downwinders Consortium</h3>
+        <h3>Founding of the Tularosa Basin Downwinders Consortium</h3>
 
-    <p>
-      Tina Cordova and Fred Tyler founded the Tularosa Basin Downwinders
-      Consortium in 2005 to advocate for people affected by radioactive
-      fallout from the Trinity test.
-    </p>
+        <p>
+          Tina Cordova and Fred Tyler founded the Tularosa Basin Downwinders
+          Consortium in 2005 to advocate for people affected by radioactive
+          fallout from the Trinity test.
+        </p>
 
-    <img
-      src="{{ '/assets/images/TCordova.jpg' | relative_url }}"
-      alt="Tina Cordova, one of the founders of the Tularosa Basin Downwinders Consortium"
-      class="timeline-image">
+        <img
+          src="{{ '/assets/images/TCordova.jpg' | relative_url }}"
+          alt="Tina Cordova, one of the founders of the Tularosa Basin Downwinders Consortium"
+          class="timeline-image">
 
-    <p class="timeline-image-caption">
-      Photo courtesy of the
-      <a href="https://www.trinitydownwinders.com/"
-         target="_blank" rel="noopener noreferrer">
-        Tularosa Downwinders website
-      </a>.
-    </p>
+        <p class="timeline-image-caption">
+          Photo courtesy of the
+          <a href="https://www.trinitydownwinders.com/"
+             target="_blank" rel="noopener noreferrer">
+            Tularosa Downwinders website
+          </a>.
+        </p>
 
-    <div class="story-box">
-      <h3>Tina Cordova</h3>
-      <p>
-        Tina Cordova leads the effort for environmental justice needed
-        because of the Trinity site test. She advocates the cause anywhere
-        she can; she has spoken at the United Nations, and has met with
-        multiple members of the U.S. Congress, such as Senator Ben Lujan
-        and Representative Melanie Stansbury, to fight for the justice
-        that will allow the impacted people to get health care that they need.
-      </p>
-    </div>
+        <div class="story-box">
+          <h3>Tina Cordova</h3>
+          <p>
+            Tina Cordova leads the effort for environmental justice needed
+            because of the Trinity site test. She advocates the cause anywhere
+            she can; she has spoken at the United Nations, and has met with
+            multiple members of the U.S. Congress, such as Senator Ben Lujan
+            and Representative Melanie Stansbury, to fight for the justice
+            that will allow the impacted people to get health care that they need.
+          </p>
+        </div>
 
-  </div>
-</article>
+      </div>
+    </article>
 
-<!-- RECA Expansion, 2025 -->
-<article class="timeline-event">
+    <!-- RECA Expansion, 2025 -->
+    <article class="timeline-event">
 
-  <time class="timeline-date" datetime="2025-07-04">
-    July 4, 2025 — RECA signed into law
-  </time>
+      <time class="timeline-date" datetime="2025-07-04">
+        July 4, 2025 — RECA signed into law
+      </time>
 
-  <div class="timeline-connector">
-    <span class="timeline-marker"></span>
-  </div>
+      <div class="timeline-connector">
+        <span class="timeline-marker"></span>
+      </div>
 
-  <div class="timeline-content">
+      <div class="timeline-content">
 
-    <h3>Passage of the RECA Act</h3>
+        <h3>Passage of the RECA Act</h3>
 
-    <p>
-      Congress passed legislation reauthorizing and expanding the
-      Radiation Exposure Compensation Act in 2025.
-    </p>
+        <p>
+          Congress passed legislation reauthorizing and expanding the
+          Radiation Exposure Compensation Act in 2025.
+        </p>
 
-    <img
-      src="{{ '/assets/images/Lujan.jpg' | relative_url }}"
-      alt="Senator Ben Ray Luján of New Mexico"
-      class="timeline-image">
+        <img
+          src="{{ '/assets/images/Lujan.jpg' | relative_url }}"
+          alt="Senator Ben Ray Luján of New Mexico"
+          class="timeline-image">
 
-    <p class="timeline-image-caption">
-      Senator Ben Ray Luján (D-NM). Photo courtesy of
-      <a href="https://psr.org/democrat-and-republican-lawmakers-join-forces-to-say-expand-the-radiation-exposure-compensation-act/"
-         target="_blank" rel="noopener noreferrer">
-        Physicians for Social Responsibility
-      </a>.
-    </p>
+        <p class="timeline-image-caption">
+          Senator Ben Ray Luján (D-NM). Photo courtesy of
+          <a href="https://psr.org/democrat-and-republican-lawmakers-join-forces-to-say-expand-the-radiation-exposure-compensation-act/"
+             target="_blank" rel="noopener noreferrer">
+            Physicians for Social Responsibility
+          </a>.
+        </p>
 
-    <div class="story-box">
-      <h3>Senator Ben Ray Luján and RECA</h3>
-      <p>
-        Senator Lujan, along with Senator Heinrich, and Representatives
-        Leger-Fernandez, Stansbury, and Vasquez worked alongside bipartisan
-        colleagues to pass the RECA (Radiation Exposure Compensation Act)
-        in 2025. This act gives victims (both direct and indirect) or
-        surviving family members cash compensation to offset medical
-        bills and living expenses caused by the radiation.
-      </p>
-    </div>
+        <div class="story-box">
+          <h3>Senator Ben Ray Luján and RECA</h3>
+          <p>
+            Senator Lujan, along with Senator Heinrich, and Representatives
+            Leger-Fernandez, Stansbury, and Vasquez worked alongside bipartisan
+            colleagues to pass the RECA (Radiation Exposure Compensation Act)
+            in 2025. This act gives victims (both direct and indirect) or
+            surviving family members cash compensation to offset medical
+            bills and living expenses caused by the radiation.
+          </p>
+        </div>
 
-  </div>
-</article>
-  </div>
-</div><!-- WATER QUALITY --><div class="justice-unit">
-  <h2>Water Quality in New Mexico</h2>  <div class="historical-timeline"><!-- Gold King Mine Spill, 2015 -->
-<article class="timeline-event">
+      </div>
+    </article>
 
-  <time class="timeline-date" datetime="2015-08-05">
-    August 5, 2015
-  </time>
+</div>
+</div>
+<!-- WATER QUALITY -->
+<div class="justice-unit">
+  <h2>Water Quality in New Mexico</h2>
+<div class="historical-timeline">
+    <!-- Gold King Mine Spill, 2015 -->
+    <article class="timeline-event">
 
-  <div class="timeline-connector">
-    <span class="timeline-marker"></span>
-  </div>
+      <time class="timeline-date" datetime="2015-08-05">
+        August 5, 2015
+      </time>
 
-  <div class="timeline-content">
+      <div class="timeline-connector">
+        <span class="timeline-marker"></span>
+      </div>
 
-    <h3>The Gold King Mine Spill</h3>
+      <div class="timeline-content">
 
-    <p>
-      An EPA-led cleanup operation accidentally released approximately
-      3 million gallons of contaminated mine water into Cement Creek,
-      which flows into the Animas and San Juan Rivers.
-    </p>
+        <h3>The Gold King Mine Spill</h3>
 
-    <img
-      src="{{ '/assets/images/2015EPA.jpg' | relative_url }}"
-      alt="Photograph documenting the Gold King Mine environmental disaster"
-      class="timeline-image">
+        <p>
+          An EPA-led cleanup operation accidentally released approximately
+          3 million gallons of contaminated mine water into Cement Creek,
+          which flows into the Animas and San Juan Rivers.
+        </p>
 
-    <p class="timeline-image-caption">
-      Photograph courtesy of the
-      <a href="https://www.denverpost.com/2017/06/12/gold-king-mine-inspector-general-clears-epa/"
-         target="_blank" rel="noopener noreferrer">
-        Denver Post
-      </a>.
-    </p>
+        <img
+          src="{{ '/assets/images/2015EPA.jpg' | relative_url }}"
+          alt="Photograph documenting the Gold King Mine environmental disaster"
+          class="timeline-image">
 
-    <div class="story-box">
-      <h3>The Gold King Mine Spill of 2015</h3>
-      <p>
-        During an EPA-led cleanup investigation on August 5, 2015,
-        approximately 3 million gallons of contaminated mine water
-        and sediment were accidentally released from the Gold King
-        Mine near Silverton, Colorado, into Cement Creek. The plume
-        flowed into the Animas River and eventually the San Juan River,
-        affecting waterways in northern New Mexico, including the
-        area around Shiprock.
-      </p>
-    </div>
+        <p class="timeline-image-caption">
+          Photograph courtesy of the
+          <a href="https://www.denverpost.com/2017/06/12/gold-king-mine-inspector-general-clears-epa/"
+             target="_blank" rel="noopener noreferrer">
+            Denver Post
+          </a>.
+        </p>
 
-  </div>
-</article>
+        <div class="story-box">
+          <h3>The Gold King Mine Spill of 2015</h3>
+          <p>
+            During an EPA-led cleanup investigation on August 5, 2015,
+            approximately 3 million gallons of contaminated mine water
+            and sediment were accidentally released from the Gold King
+            Mine near Silverton, Colorado, into Cement Creek. The plume
+            flowed into the Animas River and eventually the San Juan River,
+            affecting waterways in northern New Mexico, including the
+            area around Shiprock.
+          </p>
+        </div>
 
-<!-- Kate Ferlic Lawsuit, 2018 -->
-<article class="timeline-event">
+      </div>
+    </article>
 
-  <time class="timeline-date" datetime="2018-04-04">
-    April 4, 2018
-  </time>
+    <!-- Kate Ferlic Lawsuit, 2018 -->
+    <article class="timeline-event">
 
-  <div class="timeline-connector">
-    <span class="timeline-marker"></span>
-  </div>
+      <time class="timeline-date" datetime="2018-04-04">
+        April 4, 2018
+      </time>
 
-  <div class="timeline-content">
+      <div class="timeline-connector">
+        <span class="timeline-marker"></span>
+      </div>
 
-    <h3>Kate Ferlic Files Lawsuit Against the EPA</h3>
-    <p></p>
+      <div class="timeline-content">
 
-    <img
-      src="{{ '/assets/images/ferlic.jpg' | relative_url }}"
-      alt="Santa Fe attorney Kate Ferlic"
-      class="timeline-image">
+        <h3>Kate Ferlic Files Lawsuit Against the EPA</h3>
+        <p></p>
 
-    <p class="timeline-image-caption">
-      Photograph courtesy of
-      <a href="https://newmexicowomen.org/our-board/kate-ferlic-2-224x300-2/"
-         target="_blank" rel="noopener noreferrer">
-        New Mexico Women
-      </a>.
-    </p>
+        <img
+          src="{{ '/assets/images/ferlic.jpg' | relative_url }}"
+          alt="Santa Fe attorney Kate Ferlic"
+          class="timeline-image">
 
-    <div class="story-box">
-      <h3>Lawsuit filed by Ferlic</h3>
-      <p>
-        On behalf of numerous plaintiffs, including Navajo plaintiffs
-        from northwestern New Mexico, Santa Fe attorney Kate Ferlic
-        filed a lawsuit seeking compensation for damages caused by
-        the Gold King Mine spill and the subsequent contamination
-        of the San Juan River.
-      </p>
-    </div>
+        <p class="timeline-image-caption">
+          Photograph courtesy of
+          <a href="https://newmexicowomen.org/our-board/kate-ferlic-2-224x300-2/"
+             target="_blank" rel="noopener noreferrer">
+            New Mexico Women
+          </a>.
+        </p>
 
-  </div>
-</article>
+        <div class="story-box">
+          <h3>Lawsuit filed by Ferlic</h3>
+          <p>
+            On behalf of numerous plaintiffs, including Navajo plaintiffs
+            from northwestern New Mexico, Santa Fe attorney Kate Ferlic
+            filed a lawsuit seeking compensation for damages caused by
+            the Gold King Mine spill and the subsequent contamination
+            of the San Juan River.
+          </p>
+        </div>
 
-<!-- New Mexico and Navajo Nation Settlements, 2022 -->
-<article class="timeline-event">
+      </div>
+    </article>
 
-  <time class="timeline-date" datetime="2022-06-16">
-    June 16, 2022
-  </time>
+    <!-- New Mexico and Navajo Nation Settlements, 2022 -->
+    <article class="timeline-event">
 
-  <div class="timeline-connector">
-    <span class="timeline-marker"></span>
-  </div>
+      <time class="timeline-date" datetime="2022-06-16">
+        June 16, 2022
+      </time>
 
-  <div class="timeline-content">
+      <div class="timeline-connector">
+        <span class="timeline-marker"></span>
+      </div>
 
-    <h3>New Mexico and Navajo Nation Reach Settlements</h3>
+      <div class="timeline-content">
 
-    <p>
-      New Mexico announced a $32 million settlement with the federal
-      government over the Gold King Mine spill. The Navajo Nation
-      separately reached a $31 million settlement.
-    </p>
+        <h3>New Mexico and Navajo Nation Reach Settlements</h3>
 
-    <img
-      src="{{ '/assets/images/settlement.jpg' | relative_url }}"
-      alt="Gold King Mine spill settlement announcement"
-      class="timeline-image">
+        <p>
+          New Mexico announced a $32 million settlement with the federal
+          government over the Gold King Mine spill. The Navajo Nation
+          separately reached a $31 million settlement.
+        </p>
 
-    <p class="timeline-image-caption">
-      Photograph courtesy of
-      <a href="https://sourcenm.com/2022/06/16/new-mexico-reaches-32m-settlement-for-2015-gold-king-mine-spill-that-turned-the-animas-river-yellow/"
-         target="_blank" rel="noopener noreferrer">
-        Source New Mexico
-      </a>.
-    </p>
+        <img
+          src="{{ '/assets/images/settlement.jpg' | relative_url }}"
+          alt="Gold King Mine spill settlement announcement"
+          class="timeline-image">
 
-    <div class="story-box">
-      <h3>Settlement for the Gold King Mine Spill</h3>
-      <p>
-        On June 16, 2022, New Mexico announced a $32 million settlement
-        with the federal government for damages associated with the
-        2015 Gold King Mine spill. The settlement included $18.1 million
-        to reimburse emergency response costs, $10 million for natural
-        resource restoration, and $3.5 million for water quality and
-        cleanup. Separately, the Navajo Nation reached a $31 million
-        settlement with the federal government. These agreements
-        represented compensation for the damage caused by the spill
-        and funding for environmental restoration.
-      </p>
-    </div>
+        <p class="timeline-image-caption">
+          Photograph courtesy of
+          <a href="https://sourcenm.com/2022/06/16/new-mexico-reaches-32m-settlement-for-2015-gold-king-mine-spill-that-turned-the-animas-river-yellow/"
+             target="_blank" rel="noopener noreferrer">
+            Source New Mexico
+          </a>.
+        </p>
 
-  </div>
-</article>
+        <div class="story-box">
+          <h3>Settlement for the Gold King Mine Spill</h3>
+          <p>
+            On June 16, 2022, New Mexico announced a $32 million settlement
+            with the federal government for damages associated with the
+            2015 Gold King Mine spill. The settlement included $18.1 million
+            to reimburse emergency response costs, $10 million for natural
+            resource restoration, and $3.5 million for water quality and
+            cleanup. Separately, the Navajo Nation reached a $31 million
+            settlement with the federal government. These agreements
+            represented compensation for the damage caused by the spill
+            and funding for environmental restoration.
+          </p>
+        </div>
 
-<!-- Add additional Water Quality events here -->
-  </div>
-</div><!-- AIR QUALITY SECTION WILL GO HERE --><!-- NUCLEAR WASTE STORAGE SECTION WILL GO HERE --><!-- REFERENCES --><div class="references">
-  <strong>References</strong>  <p>
+      </div>
+    </article>
+
+    <!-- Add additional Water Quality events here -->
+
+</div>
+</div>
+<!-- AIR QUALITY SECTION WILL GO HERE -->
+<!-- NUCLEAR WASTE STORAGE SECTION WILL GO HERE -->
+<!-- REFERENCES -->
+<div class="references">
+  <strong>References</strong>
+<p>
     Seyl, Emily. “Striking New Views of the First Atomic Bomb Test:
     Forgotten Photos of the Trinity Detonation Show the Immensity
     of the Project.” <em>IEEE Spectrum</em>, May 15, 2026.
@@ -326,47 +369,54 @@ Environmental Justice in New Mexico
        target="_blank" rel="noopener noreferrer">
       Trinity nuclear test photographs.
     </a>
-  </p>  <p>
+  </p>
+<p>
     National WWII Museum.
     <a href="https://www.nationalww2museum.org/war/articles/trinity-why-it-really-mattered"
        target="_blank" rel="noopener noreferrer">
       “Trinity: Why It Really Mattered.”
     </a>
-  </p>  <p>
+  </p>
+<p>
     Tularosa Basin Downwinders Consortium.
     <a href="https://www.trinitydownwinders.com/"
        target="_blank" rel="noopener noreferrer">
       Tularosa Downwinders.
     </a>
-  </p>  <p>
+  </p>
+<p>
     Physicians for Social Responsibility.
     <a href="https://psr.org/democrat-and-republican-lawmakers-join-forces-to-say-expand-the-radiation-exposure-compensation-act/"
        target="_blank" rel="noopener noreferrer">
       Democrat and Republican lawmakers join forces to say expand the
       Radiation Exposure Compensation Act.
     </a>
-  </p>  <p>
+  </p>
+<p>
     Finley, Bruce. “Gold King Mine: Inspector General Clears EPA.”
     <em>The Denver Post</em>, June 12, 2017.
     <a href="https://www.denverpost.com/2017/06/12/gold-king-mine-inspector-general-clears-epa/"
        target="_blank" rel="noopener noreferrer">
       Read the article.
     </a>
-  </p>  <p>
+  </p>
+<p>
     New Mexico Women.
     <a href="https://newmexicowomen.org/our-board/kate-ferlic-2-224x300-2/"
        target="_blank" rel="noopener noreferrer">
       “Kate Ferlic.”
     </a>
     Accessed December 3, 2026.
-  </p>  <p>
+  </p>
+<p>
     CourtListener.
     <a href="https://www.courtlistener.com/docket/6506557/parties/in-re-gold-king-mine-release-in-san-juan-county-colorado-on-august-5/"
        target="_blank" rel="noopener noreferrer">
       “In re Gold King Mine Release in San Juan County, Colorado on August 5.”
     </a>
     Docket entry documenting the April 4, 2018 filing.
-  </p><p>
+  </p>
+<p>
   Lohmann, Patrick. “NM Reaches $32M Settlement for 2015 Gold King
   Mine Spill That Turned the Animas River Yellow.”
   <em>Source New Mexico</em>, June 16, 2022.
@@ -374,4 +424,15 @@ Environmental Justice in New Mexico
      target="_blank" rel="noopener noreferrer">
     Read the article.
   </a>
-</p></div>
+</p>
+
+</div>
+
+<div class="page-navigation" style="display: flex; justify-content: space-between; align-items: center; gap: 20px; margin: 40px 0 20px;">
+  <a href="{{ '/educator-rights/' | relative_url }}" style="display: inline-block; padding: 10px 18px; border: 1px solid var(--sage); border-radius: 4px; text-decoration: none;">
+    &larr; Educator Rights
+  </a>
+  <a href="{{ '/prisoner-rights/' | relative_url }}" style="display: inline-block; padding: 10px 18px; border: 1px solid var(--sage); border-radius: 4px; text-decoration: none;">
+    Prisoner Rights &rarr;
+  </a>
+</div>
