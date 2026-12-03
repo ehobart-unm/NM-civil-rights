@@ -141,7 +141,7 @@
 .historical-timeline .timeline-content {
   display: grid;
   grid-template-rows: 4.2em 8em 150px 2.8em auto;
-  padding-top: 10px;
+  padding-top: 40px;
 }
 
 .historical-timeline .timeline-content > h3 {
