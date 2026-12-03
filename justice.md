@@ -8,7 +8,7 @@ position: 3
 summary: New Mexico residents have been subjected to many forms of environmental injustice, but this page will tell stories of perseverance and grit as New Mexicans have fought to make their home a safer and better place to live.
 thumbnail: /assets/images/trinity.jpg
 ---
-Nuclear Environmental Justice for New Mexicans
+<h3>The New Mexico environment is home to over 2 million people, and these advocates to make sure it stays as clean and healthy as possible for people and wildlife</h3>
 Nuclear Armageddon?
 {% include images/figure.html
 class="left"
@@ -145,7 +145,26 @@ Environmental Justice in New Mexico
 </div>
 </div>
 <div class="justice-unit">
-<h2>Air Quality in New Mexico</h2>
+<h2>Water Quality in New Mexico</h2>
+
+<div class="historical-timeline">
+    <article class="timeline-event">
+      <time class="timeline-date" datetime="1972-10-10">
+        October 10, 1972
+      </time>
+
+      <div class="timeline-connector">
+        <span class="timeline-marker"></span>
+      </div>
+
+      <div class="timeline-content">
+        <h3>The Texas-New Mexico Pipeline Company crude oil pipeline near Shiprock, New Mexico ruptured</h3>
+        <p>This event sent 285,000 gallons of crude oil into the San Juan River</p>
+
+
+
+
+    
   <!-- Add the air quality timeline, photographs, and story boxes here. -->
 </div>
 <div class="references">
