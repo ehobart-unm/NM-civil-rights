@@ -295,7 +295,11 @@ Environmental Justice in New Mexico
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
   </div>  <div class="timeline-content"><h3>Atencio v. State of New Mexico</h3>
-<p></p>
+
+<p>
+  The New Mexico Supreme Court agreed to hear the case, with oral
+  arguments scheduled for December 2026.
+</p>
 
 <img
   src="{{ '/assets/images/Atencio.jpg' | relative_url }}"
@@ -326,7 +330,7 @@ Environmental Justice in New Mexico
     January 17, 2025
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content"><h3>US Environmental Protection Agency (EPA) Opens an Investigation into Clean Air and Its Impact on Minority Groups</h3>
+  </div>  <div class="timeline-content" style="grid-template-rows: auto 8em 150px 2.8em auto;"><h3>US Environmental Protection Agency (EPA) Opens an Investigation into Clean Air and Its Impact on Minority Groups</h3>
 
 <p>
   The Los Jardines Institute files a request with the EPA to examine
@@ -359,7 +363,9 @@ Environmental Justice in New Mexico
   </div>
 </article><!-- Add the third Air Quality event here -->
   </div>
-</div><!-- NUCLEAR WASTE STORAGE SECTION WILL GO HERE -->\n<span id="nuclear-waste-storage"></span><!-- REFERENCES --><div class="references">
+</div><!-- NUCLEAR WASTE STORAGE SECTION WILL GO HERE -->
+<span id="nuclear-waste-storage"></span><!-- REFERENCES -->
+<div class="references">
   <strong>References</strong>  <p>
     Seyl, Emily. “Striking New Views of the First Atomic Bomb Test:
     Forgotten Photos of the Trinity Detonation Show the Immensity
@@ -408,22 +414,21 @@ Environmental Justice in New Mexico
       “In re Gold King Mine Release in San Juan County, Colorado on August 5.”
     </a>
     Docket entry documenting the April 4, 2018 filing.
-  </p><p>
-  Lohmann, Patrick. “NM Reaches $32M Settlement for 2015 Gold King
-  Mine Spill That Turned the Animas River Yellow.”
-  <em>Source New Mexico</em>, June 16, 2022.
-  <a href="https://sourcenm.com/2022/06/16/new-mexico-reaches-32m-settlement-for-2015-gold-king-mine-spill-that-turned-the-animas-river-yellow/"
-     target="_blank" rel="noopener noreferrer">
-    Read the article.
-  </a>
-</p>  <p>
+  </p>  <p>
+    Lohmann, Patrick. “NM Reaches $32M Settlement for 2015 Gold King
+    Mine Spill That Turned the Animas River Yellow.”
+    <em>Source New Mexico</em>, June 16, 2022.
+    <a href="https://sourcenm.com/2022/06/16/new-mexico-reaches-32m-settlement-for-2015-gold-king-mine-spill-that-turned-the-animas-river-yellow/"
+       target="_blank" rel="noopener noreferrer">
+      Read the article.
+    </a>
+  </p>  <p>
     High Country News. “Western Climate Litigants Keep Fighting.”
     <a href="https://www.hcn.org/articles/western-climate-litigants-keep-fighting/"
        target="_blank" rel="noopener noreferrer">
       Read the article.
     </a>
-  </p>
-  <p>
+  </p>  <p>
     Los Jardines Institute.
     <a href="https://losjardinesinstitute.org/"
        target="_blank" rel="noopener noreferrer">
