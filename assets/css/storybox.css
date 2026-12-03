@@ -215,3 +215,28 @@
   max-width: 100%;
   box-sizing: border-box;
 }
+/* =========================================
+   PAGE NAVIGATION BUTTONS
+   ========================================= */
+
+.page-navigation {
+  display: flex;
+  justify-content: flex-end;
+  margin: 40px 0;
+}
+
+.next-page-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background: var(--sage);
+  color: white !important;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.next-page-button:hover {
+  background: var(--text-muted);
+  text-decoration: none;
+}
