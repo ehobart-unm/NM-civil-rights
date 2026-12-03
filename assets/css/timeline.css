@@ -124,3 +124,46 @@
     flex-basis: 240px;
   }
 }
+
+/* ==========================================
+   ALIGNMENT OF HORIZONTAL TIMELINE EVENTS
+   ========================================== */
+
+/* Give all dates the same vertical space */
+
+.timeline-date {
+  min-height: 2.5em;
+  line-height: 1.25;
+  box-sizing: border-box;
+}
+
+/* Give event headings consistent height */
+
+.timeline-content > h3 {
+  min-height: 3.6em;
+  line-height: 1.2;
+  box-sizing: border-box;
+}
+
+/* Reserve equal space for introductory descriptions */
+
+.timeline-content > p:not(.timeline-image-caption) {
+  min-height: 8em;
+  box-sizing: border-box;
+}
+
+/* Keep photograph dimensions consistent */
+
+.timeline-image {
+  height: 150px;
+  width: 100%;
+  object-fit: contain;
+}
+
+/* Reserve equal space for photograph captions */
+
+.timeline-content > .timeline-image-caption {
+  min-height: 2.8em;
+  box-sizing: border-box;
+}
+
