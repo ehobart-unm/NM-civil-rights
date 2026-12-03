@@ -1,3 +1,4 @@
+---
 title: Environmental Justice
 layout: base
 permalink: /justice/
@@ -6,7 +7,8 @@ homepage: TRUE
 position: 3
 summary: New Mexico residents have been subjected to many forms of environmental injustice, but this page will tell stories of perseverance and grit as New Mexicans have fought to make their home a safer and better place to live.
 thumbnail: /assets/images/trinity.jpg
-<h3>The New Mexico environment is home to over 2 million people, and these advocates work to make sure it stays as clean and healthy as possible for people and wildlife.</h3>Nuclear Armageddon?
+---title: Environmental Justice
+
 
 {% include images/figure.html
 class="left"
