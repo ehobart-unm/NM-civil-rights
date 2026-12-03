@@ -175,11 +175,19 @@ Environmental Justice in New Mexico
 
     <p class="timeline-image-caption">
       Photograph courtesy of the
-      <a href="https://www.epa.gov/office-inspector-general/report-gold-king-mine-release-inspector-general-response-congressional"
+      <a href="https://www.denverpost.com/2017/06/12/gold-king-mine-inspector-general-clears-epa/"
          target="_blank" rel="noopener noreferrer">
-        U.S. Environmental Protection Agency
+        Denver Post
       </a>.
     </p>
+  <div class="story-box">
+          <h3>The Gold King Mine Spill of 2015</h3>
+          <p>
+During an EPA-led cleanup investigation on August 5, 2015, approximately 3 million gallons of contaminated mine water and sediment were accidentally released from the Gold King Mine near Silverton, Colorado, into Cement Creek. The plume flowed into the Animas River and eventually the San Juan River, affecting waterways in northern New Mexico, including the area around Shiprock.
+          </p>
+        </div>
+      </div>
+    </article>
 
   </div>
 </article>
