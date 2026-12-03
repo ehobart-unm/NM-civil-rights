@@ -452,11 +452,11 @@ Environmental Justice in New Mexico
        target="_blank" rel="noopener noreferrer">
       Read the article.
     </a>
-  </p></div><div class="page-navigation" style="display: flex; justify-content: space-between; align-items: center; gap: 20px; margin: 40px 0 20px;">
-  <a href="{{ '/educator-rights/' | relative_url }}" style="display: inline-block; padding: 10px 18px; border: 1px solid var(--sage); border-radius: 4px; text-decoration: none;">
-    &larr; Educator Rights
+  </p></div><div class="page-navigation">
+  <a href="{{ '/educator-rights/' | relative_url }}">
+    &larr; Previous Page: Educator Rights
   </a>
-  <a href="{{ '/prisoner-rights/' | relative_url }}" style="display: inline-block; padding: 10px 18px; border: 1px solid var(--sage); border-radius: 4px; text-decoration: none;">
-    Prisoner Rights &rarr;
+  <a href="{{ '/prisoner-rights/' | relative_url }}">
+    Next Page: Prisoner Rights &rarr;
   </a>
 </div>
