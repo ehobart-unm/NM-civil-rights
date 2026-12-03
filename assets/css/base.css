@@ -580,3 +580,6 @@ ACCESSIBILITY UTILITIES
   background: #999;
   border-radius: 5px;
 }
+html {
+  scroll-behavior: smooth;
+}
