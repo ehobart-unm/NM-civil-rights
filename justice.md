@@ -161,12 +161,28 @@ Environmental Justice in New Mexico
         <h3>The Texas-New Mexico Pipeline Company crude oil pipeline near Shiprock, New Mexico ruptured</h3>
         <p>This event sent 285,000 gallons of crude oil into the San Juan River</p>
 
+ <img
+          src="{{ '/assets/images/Updated_EPA.jpeg' | relative_url }}"
+          alt="The San Juan River after the oil spill"
+          class="timeline-image">
 
+        <p class="timeline-image-caption">
+          Enhanced photo labeling the oil slick and the log boom capturing the oil. Photo courtesy of
+          <a href="https://catalog.archives.gov/id/545632"
+             target="_blank" rel="noopener noreferrer">
+            National Archives and Records Administration (NARA)
+          </a>.
+        </p>
 
 
     
   <!-- Add the air quality timeline, photographs, and story boxes here. -->
-</div>
+
+      </div> <!-- Closes timeline-content -->
+    </article> <!-- Closes timeline-event -->
+  </div> <!-- Closes historical-timeline -->
+</div> <!-- Closes Water Quality justice-unit -->
+
 <div class="references">
 <strong>References</strong>
 <p>
@@ -192,4 +208,12 @@ Environmental Justice in New Mexico
       Democrat and Republican lawmakers join forces to say expand the Radiation Exposure Compensation Act.
     </a>
   </p>
+    <p>
+  National Archives and Records Administration.
+  <a href="https://catalog.archives.gov/id/545632"
+     target="_blank" rel="noopener noreferrer">
+    Archival photograph of an oil containment log boom and oil slick,
+    National Archives Catalog, Identifier 545632.
+  </a>
+</p>
 </div>
