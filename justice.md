@@ -289,7 +289,38 @@ Environmental Justice in New Mexico
 </article><!-- Add additional Water Quality events here -->
   </div>
 </div><!-- AIR QUALITY --><div class="justice-unit" id="air-quality">
-  <h2>Air Quality in New Mexico</h2>  <div class="historical-timeline"><!-- Atencio v. State of New Mexico, May 2023 -->
+  <h2>Air Quality in New Mexico</h2>  <div class="historical-timeline"><!-- Earth Day in New Mexico, April 1970 -->
+<article class="timeline-event">  <time class="timeline-date" datetime="1970-04">
+    April 1970
+  </time>  <div class="timeline-connector">
+    <span class="timeline-marker"></span>
+  </div>  <div class="timeline-content"><h3>Earth Day Comes to New Mexico</h3>
+<p></p>
+
+<img
+  src="{{ '/assets/images/sandoval.jpg' | relative_url }}"
+  alt="Arturo Sandoval, New Mexico civil rights activist and Earth Day participant"
+  class="timeline-image">
+
+<p class="timeline-image-caption">
+  Sandoval, third from left, participated in Earth Day discussions in
+  Washington, DC. Image courtesy of
+  <a href="https://www.tpl.org/blog/earth-day-arturo-sandoval"
+     target="_blank" rel="noopener noreferrer">
+    The Trust for Public Land Blog
+  </a>.
+</p>
+
+<div class="story-box">
+  <h3>UNM Civil Rights Activist Arturo Sandoval and Earth Day</h3>
+  <p>
+    Arturo Sandoval, from northern New Mexico, was concerned about air
+    pollution, amongst other issues, and participated in the creation
+    of the first Earth Day.
+  </p>
+</div>
+  </div>
+</article><!-- Atencio v. State of New Mexico, May 2023 -->
 <article class="timeline-event">  <time class="timeline-date" datetime="2023-05">
     May 2023
   </time>  <div class="timeline-connector">
@@ -433,6 +464,12 @@ Environmental Justice in New Mexico
     <a href="https://losjardinesinstitute.org/"
        target="_blank" rel="noopener noreferrer">
       Official website.
+    </a>
+  </p>  <p>
+    The Trust for Public Land. “Earth Day: Arturo Sandoval.”
+    <a href="https://www.tpl.org/blog/earth-day-arturo-sandoval"
+       target="_blank" rel="noopener noreferrer">
+      Read the article.
     </a>
   </p>
 </div><div class="page-navigation">
