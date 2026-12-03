@@ -22,10 +22,9 @@ Nuclear Environmental Justice for New Mexicans
 {% include images/figure.html
   class="left"
   width="45%"
-  caption="The Trinity site .016 seconds after detonation.  Picture courtsey of IEEE: https://spectrum.ieee.org/trinity-nuclear-test"
+  caption="The Trinity site .016 seconds after detonation. Photograph courtesy of [IEEE Spectrum](https://spectrum.ieee.org/trinity-nuclear-test)."
   image-path="/assets/images/mushroom.jpg"
 %}
-
 ## Environmental Justice in New Mexico
 
 <div class="story-box">
@@ -62,12 +61,16 @@ Nuclear Environmental Justice for New Mexicans
 
       <img
         src="{{ '/assets/images/trinity2.jpg' | relative_url }}"
-        alt="The explosion at White Sands Missile Range"
+        alt="The Trinity nuclear test explosion in New Mexico, July 16, 1945"
         class="timeline-image">
 
-      <p class="timeline-image-caption">
-        Photo courtesy of the WWII museum: https://www.nationalww2museum.org/war/articles/trinity-why-it-really-mattered.
-      </p>
+     <p class="timeline-image-caption">
+  Photo courtesy of the
+  <a href="https://www.nationalww2museum.org/war/articles/trinity-why-it-really-mattered"
+     target="_blank" rel="noopener noreferrer">
+    National WWII Museum
+  </a>.
+</p>
       
 
 <div class="story-box">
@@ -93,14 +96,22 @@ When the United States government decided to test the atomic bomb, which was the
     <div class="timeline-content">
       <h3>Founding of the Tularosa Downwinders Organization
       Tularosa, New Mexico</h3>
-      <p>Tina Cordova and Fred Tyler founded the downwinders to aid people impacted by the Trinity test</p>
+      <p>
+  Tina Cordova and Fred Tyler founded the Tularosa Basin Downwinders Consortium
+  in 2005 to advocate for people affected by radioactive fallout from the Trinity test.
+</p>
       <img
         src="{{ '/assets/images/TCordova.jpg' | relative_url }}"
         alt="Tina Cordova - one of the founders of the Tularosa Downwinders"
         class="timeline-image">
 
-      <p class="timeline-image-caption">
-        Photo courtesy of the Trinity Downwinders Website: https://www.trinitydownwinders.com/. </p>
+    <p class="timeline-image-caption">
+  Photo courtesy of the
+  <a href="https://www.trinitydownwinders.com/"
+     target="_blank" rel="noopener noreferrer">
+    Tularosa Downwinders website
+  </a>.
+</p>
         
 <div class="story-box">
 
