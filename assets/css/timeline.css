@@ -125,52 +125,68 @@
   }
 }
 
-
 /* ==========================================
-   ALIGNMENT OF HORIZONTAL TIMELINE EVENTS
+   GRID ALIGNMENT OF HORIZONTAL TIMELINE EVENTS
    ========================================== */
 
 /* Align dates and timeline markers */
 
-.timeline-date {
+.historical-timeline .timeline-event {
+  display: grid;
+  grid-template-rows: 4em 23px auto;
+}
+
+.historical-timeline .timeline-date {
   height: 3.5em;
+  margin: 0;
   line-height: 1.25;
   box-sizing: border-box;
 }
 
-/* Give headings a consistent height */
+.historical-timeline .timeline-connector {
+  align-self: end;
+  margin: 0;
+}
 
-.timeline-content > h3 {
-  height: 3.6em;
+/* Align headings, descriptions, photographs and captions */
+
+.historical-timeline .timeline-content {
+  display: grid;
+  grid-template-rows: 3.6em 8em 150px 2.8em auto;
+}
+
+.historical-timeline .timeline-content > h3 {
+  height: auto;
+  min-height: 0;
+  margin: 0;
   line-height: 1.2;
-  box-sizing: border-box;
-  overflow: hidden;
 }
 
-/* Reserve equal space for introductory descriptions */
-
-.timeline-content > p:not(.timeline-image-caption) {
-  height: 8em;
-  box-sizing: border-box;
-  overflow: hidden;
+.historical-timeline .timeline-content > p:not(.timeline-image-caption) {
+  height: auto;
+  min-height: 0;
+  margin: 0;
+  line-height: 1.6;
 }
 
-/* Keep photographs consistently sized */
-
-.timeline-image {
-  display: block;
+.historical-timeline .timeline-content > .timeline-image {
   width: 100%;
   height: 150px;
+  margin: 0;
   object-fit: contain;
   object-position: center;
 }
 
-/* Align photograph captions */
-
-.timeline-content > .timeline-image-caption {
-  height: 2.8em;
-  box-sizing: border-box;
+.historical-timeline .timeline-content > .timeline-image-caption {
+  height: auto;
+  min-height: 0;
+  margin: 0;
   overflow-wrap: anywhere;
-  overflow: hidden;
+  line-height: 1.4;
 }
 
+/* Align the tops of the story boxes */
+
+.historical-timeline .timeline-content > .story-box {
+  margin: 0;
+}
