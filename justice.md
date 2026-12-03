@@ -148,32 +148,41 @@ Environmental Justice in New Mexico
 <h2>Water Quality in New Mexico</h2>
 
 <div class="historical-timeline">
-    <article class="timeline-event">
-      <time class="timeline-date" datetime="1972-10-10">
-        October 10, 1972
-      </time>
+ <article class="timeline-event">
 
-      <div class="timeline-connector">
-        <span class="timeline-marker"></span>
-      </div>
+  <time class="timeline-date" datetime="2015-08-05">
+    August 5, 2015
+  </time>
 
-      <div class="timeline-content">
-        <h3>The Texas-New Mexico Pipeline Company crude oil pipeline near Shiprock, New Mexico ruptured</h3>
-        <p>This event sent 285,000 gallons of crude oil into the San Juan River</p>
+  <div class="timeline-connector">
+    <span class="timeline-marker"></span>
+  </div>
 
- <img
-          src="{{ '/assets/images/Updated_EPA.jpeg' | relative_url }}"
-          alt="The San Juan River after the oil spill"
-          class="timeline-image">
+  <div class="timeline-content">
 
-        <p class="timeline-image-caption">
-          Enhanced photo labeling the oil slick and the log boom capturing the oil. Photo courtesy of
-          <a href="https://catalog.archives.gov/id/545632"
-             target="_blank" rel="noopener noreferrer">
-            National Archives and Records Administration (NARA)
-          </a>.
-        </p>
+    <h3>The Gold King Mine Spill</h3>
 
+    <p>
+      An EPA-led cleanup operation accidentally released approximately
+      3 million gallons of contaminated mine water into Cement Creek,
+      which flows into the Animas and San Juan Rivers in New Mexico.
+    </p>
+
+    <img
+      src="{{ '/assets/images/2015EPA.jpg' | relative_url }}"
+      alt="Photograph documenting the Gold King Mine environmental disaster"
+      class="timeline-image">
+
+    <p class="timeline-image-caption">
+      Photograph courtesy of the
+      <a href="https://www.epa.gov/office-inspector-general/report-gold-king-mine-release-inspector-general-response-congressional"
+         target="_blank" rel="noopener noreferrer">
+        U.S. Environmental Protection Agency
+      </a>.
+    </p>
+
+  </div>
+</article>
 
     
   <!-- Add the air quality timeline, photographs, and story boxes here. -->
@@ -216,4 +225,13 @@ Environmental Justice in New Mexico
     National Archives Catalog, Identifier 545632.
   </a>
 </p>
+<p>
+  Finley, Bruce. “Gold King Mine: Inspector General Clears EPA.”
+  <em>The Denver Post</em>, June 12, 2017.
+  <a href="https://www.denverpost.com/2017/06/12/gold-king-mine-inspector-general-clears-epa/"
+     target="_blank" rel="noopener noreferrer">
+    Read the article.
+  </a>
+</p>
+    
 </div>
