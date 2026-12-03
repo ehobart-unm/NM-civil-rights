@@ -124,8 +124,8 @@ Tina Cordova leads the effort for environmental justice needed because of the Tr
   <!-- Senator Ben Ray Luján / RECA, 2025 -->
   <article class="timeline-event">
 
-    <time class="timeline-date" datetime="2025">
-      2025
+    <time class="timeline-date" datetime="2025-07-04">
+      July 4, 2025 RECA was signed into law by the President as part of the "One Big, Beautiful Bill"
     </time>
 
     <div class="timeline-connector">
@@ -158,7 +158,7 @@ Tina Cordova leads the effort for environmental justice needed because of the Tr
 
         <h3>Senator Ben Ray Luján and RECA</h3>
 
-        <!-- Add story text here. -->
+        <p>Senator Lujan, along with Senator Heinrich, and Representatives Leger-Fernandez, Stansbury, and Vasquez worked alongside bipartisan colleagues to pass the RECA (Radiation Exposure Compensation Act) in 2025.  This act gives victims (both direct and indirect) or surviving family members cash compensation to offset medical bills and living expenses caused by the radiation</p>
 
       </div>
 
