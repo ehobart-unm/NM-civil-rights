@@ -9,8 +9,7 @@ thumbnail: /assets/images/Riot aftermath.jpeg
 thumbnail-position: top
 thumbnail-zoom: 1.3
 ---
-
-Prisoner complaints
+##Prisoner complaints 
 Events leading up to the riot
 
 Duran v. Apodaca (1977): Dwight Duran, an inmate, filed a class-action civil rights lawsuit challenging unconstitutional actions at the Penitentiary of New Mexico. The ACLU's National Prison Project joined the case in 1978.
@@ -388,7 +387,7 @@ The final consent decree ordered that all inmates in the penitentiary on or at a
   </p></div><div class="page-navigation">
   <a href="{{ '/justice/' | relative_url }}" class="next-page-button">
     &larr; Previous Page: Environmental Justice
-  </a>  <a href="{{ '/docs/' | relative_url }}" class="next-page-button">
+  </a>  <a href="https://ehobart-unm.github.io/NM-civil-rights/instructions" class="next-page-button">
     Next Page: References &rarr;
   </a>
 </div>
