@@ -226,7 +226,7 @@ thumbnail: /assets/images/trinity.jpg
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
   </div>  <div class="timeline-content"><h3>Kate Ferlic Files Lawsuit Against the EPA</h3>
-<p></p>
+<p>Ferlic filed the lawsuit on behalf of the farmers and ranchers impacted by the spill on August 3, 2018.</p>
 <img
   src="{{ '/assets/images/ferlic.jpg' | relative_url }}"
   alt="Santa Fe attorney Kate Ferlic"
