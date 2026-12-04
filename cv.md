@@ -16,8 +16,7 @@ Events leading up to the riot
 
 
 _Duran v. Apodaca_ (1977):  Dwight Duran, an inmate filed a class-action civil rights lawsuit (Duran v. Apodaca) challenging the unconstitutional actions at the Penitentiary of New Mexico. The ACLU's National Prison Project joined the case in 1978
-
-The People and Events Behind Prison Reform
+<div class="justice-unit" markdown="1">The People and Events Behind Prison Reform
 Explore the cards below. Select a card to turn it over and learn more.
 <style>
 .prison-card-deck {
@@ -108,10 +107,10 @@ Explore the cards below. Select a card to turn it over and learn more.
 .prison-card-corner {
   align-self: flex-start;
   color: #596b52;
-  font-family: Georgia, serif;
-  font-size: 22px;
+  font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", Georgia, serif;
+  font-size: 26px;
   line-height: 1;
-  font-weight: bold;
+  font-weight: normal;
 }
 .prison-card-art {
   display: flex;
@@ -208,7 +207,7 @@ Explore the cards below. Select a card to turn it over and learn more.
 </style><div class="prison-card-deck" aria-label="Interactive cards about New Mexico prison reform">  <button class="prison-playing-card" type="button" aria-pressed="false" aria-label="Dwight Duran. Turn card to read more.">
     <span class="prison-playing-card-inner">
       <span class="prison-card-face prison-card-front">
-        <span class="prison-card-corner">A ♠</span>
+        <span class="prison-card-corner">⚖︎</span>
         <span class="prison-card-art">
           <img src="{{ '/assets/images/Duran.jpg' | relative_url }}" alt="Photograph of Dwight Duran">
         </span>
@@ -216,7 +215,7 @@ Explore the cards below. Select a card to turn it over and learn more.
         <span class="prison-card-hint">Click to turn</span>
       </span>
       <span class="prison-card-face prison-card-back">
-        <span class="prison-card-corner">♠ A</span>
+        <span class="prison-card-corner">⚖︎</span>
         <h3>Dwight Duran</h3>
         <p>While incarcerated at the Penitentiary of New Mexico, Duran filed a handwritten civil rights complaint in 1977 challenging prison conditions.</p>
         <span class="prison-card-hint">Click to return</span>
@@ -225,7 +224,7 @@ Explore the cards below. Select a card to turn it over and learn more.
   </button>  <button class="prison-playing-card" type="button" aria-pressed="false" aria-label="ACLU National Prison Project. Turn card to read more.">
     <span class="prison-playing-card-inner">
       <span class="prison-card-face prison-card-front">
-        <span class="prison-card-corner">K ♥</span>
+        <span class="prison-card-corner">⚖︎</span>
         <span class="prison-card-art">
           <img class="prison-card-photo-contain" src="{{ '/assets/images/aclu.jpg' | relative_url }}" alt="ACLU National Prison Project image">
         </span>
@@ -233,7 +232,7 @@ Explore the cards below. Select a card to turn it over and learn more.
         <span class="prison-card-hint">Click to turn</span>
       </span>
       <span class="prison-card-face prison-card-back">
-        <span class="prison-card-corner">♥ K</span>
+        <span class="prison-card-corner">⚖︎</span>
         <h3>ACLU National Prison Project</h3>
         <p>The ACLU's National Prison Project joined Duran's lawsuit in 1978, helping pursue the challenge to unconstitutional prison conditions.</p>
         <span class="prison-card-hint">Click to return</span>
@@ -242,13 +241,15 @@ Explore the cards below. Select a card to turn it over and learn more.
   </button>  <button class="prison-playing-card" type="button" aria-pressed="false" aria-label="Penitentiary of New Mexico. Turn card to read more.">
     <span class="prison-playing-card-inner">
       <span class="prison-card-face prison-card-front">
-        <span class="prison-card-corner">Q ♣</span>
-        <span class="prison-card-art" aria-hidden="true">♜</span>
+        <span class="prison-card-corner">⚖︎</span>
+        <span class="prison-card-art">
+          <img src="{{ '/assets/images/old_main.jpg' | relative_url }}" alt="Penitentiary of New Mexico, Old Main">
+        </span>
         <h3>Penitentiary of New Mexico</h3>
         <span class="prison-card-hint">Click to turn</span>
       </span>
       <span class="prison-card-face prison-card-back">
-        <span class="prison-card-corner">♣ Q</span>
+        <span class="prison-card-corner">⚖︎</span>
         <h3>Penitentiary of New Mexico</h3>
         <p>Known as Old Main, the facility was designed for 850 prisoners but held approximately 1,100 by February 1980.</p>
         <span class="prison-card-hint">Click to return</span>
@@ -257,13 +258,15 @@ Explore the cards below. Select a card to turn it over and learn more.
   </button>  <button class="prison-playing-card" type="button" aria-pressed="false" aria-label="The 1980 prison riot. Turn card to read more.">
     <span class="prison-playing-card-inner">
       <span class="prison-card-face prison-card-front">
-        <span class="prison-card-corner">J ♦</span>
-        <span class="prison-card-art" aria-hidden="true">♦</span>
+        <span class="prison-card-corner">⚖︎</span>
+        <span class="prison-card-art">
+          <img src="{{ '/assets/images/police2.jpg' | relative_url }}" alt="Police officers beside a bus during the 1980 prison riot">
+        </span>
         <h3>The 1980 Prison Riot</h3>
         <span class="prison-card-hint">Click to turn</span>
       </span>
       <span class="prison-card-face prison-card-back">
-        <span class="prison-card-corner">♦ J</span>
+        <span class="prison-card-corner">⚖︎</span>
         <h3>The 1980 Prison Riot</h3>
         <p>The February 1980 uprising exposed the severity of conditions at Old Main and intensified pressure for comprehensive prison reform.</p>
         <span class="prison-card-hint">Click to return</span>
@@ -272,13 +275,13 @@ Explore the cards below. Select a card to turn it over and learn more.
   </button>  <button class="prison-playing-card" type="button" aria-pressed="false" aria-label="The Duran consent decree. Turn card to read more.">
     <span class="prison-playing-card-inner">
       <span class="prison-card-face prison-card-front">
-        <span class="prison-card-corner">10 ♠</span>
+        <span class="prison-card-corner">⚖︎</span>
         <span class="prison-card-art" aria-hidden="true">§</span>
         <h3>The Duran Consent Decree</h3>
         <span class="prison-card-hint">Click to turn</span>
       </span>
       <span class="prison-card-face prison-card-back">
-        <span class="prison-card-corner">♠ 10</span>
+        <span class="prison-card-corner">⚖︎</span>
         <h3>The Duran Consent Decree</h3>
         <p>The comprehensive final decree, entered in July 1980, established court-supervised requirements for conditions and operations in the penitentiary.</p>
         <span class="prison-card-hint">Click to return</span>
@@ -287,13 +290,13 @@ Explore the cards below. Select a card to turn it over and learn more.
   </button>  <button class="prison-playing-card" type="button" aria-pressed="false" aria-label="The Special Master. Turn card to read more.">
     <span class="prison-playing-card-inner">
       <span class="prison-card-face prison-card-front">
-        <span class="prison-card-corner">9 ♥</span>
+        <span class="prison-card-corner">⚖︎</span>
         <span class="prison-card-art" aria-hidden="true">⚖</span>
         <h3>The Special Master</h3>
         <span class="prison-card-hint">Click to turn</span>
       </span>
       <span class="prison-card-face prison-card-back">
-        <span class="prison-card-corner">♥ 9</span>
+        <span class="prison-card-corner">⚖︎</span>
         <h3>The Special Master</h3>
         <p>A court-appointed Special Master helped monitor the state's compliance with the decree and report on progress toward required reforms.</p>
         <span class="prison-card-hint">Click to return</span>
@@ -311,7 +314,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 });
-</script>Dwight Duran's complaints
+</script></div>Dwight Duran's complaints
 <div class="story-box">Duran was serving a four-year sentence for passing a $35 bad check when he decided to file his complaint.
 
 He had trained himself as a constitutional lawyer prior to submitting his handwritten request to sue the Department of Corrections.
