@@ -24,39 +24,44 @@ Explore the cards below. Select a card to turn it over and learn more.
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  padding: 48px 18px 34px;
+  width: 100%;
+  max-width: 1120px;
+  box-sizing: border-box;
+  padding: 58px 18px 48px;
   margin: 18px auto 42px;
-  perspective: 1400px;
+  perspective: 1500px;
   isolation: isolate;
 }
 .prison-playing-card {
   appearance: none;
   display: block;
-  flex: 0 1 205px;
-  min-width: 0;
-  height: 300px;
+  flex: 0 0 235px;
+  width: 235px;
+  min-width: 235px;
+  height: 355px;
   padding: 0;
   border: 0;
-  border-radius: 13px;
+  border-radius: 14px;
   background: transparent;
   color: inherit;
   text-align: left;
   cursor: pointer;
-  perspective: 1000px;
+  perspective: 1100px;
   position: relative;
-  margin: 0 -27px;
+  margin: 0 -35px;
   transform-origin: 50% 100%;
   transition: transform 250ms ease, filter 250ms ease;
 }
-.prison-playing-card:nth-child(1) { transform: rotate(-15deg) translateY(28px); z-index: 1; }
-.prison-playing-card:nth-child(2) { transform: rotate(-9deg) translateY(9px); z-index: 2; }
-.prison-playing-card:nth-child(3) { transform: rotate(-3deg) translateY(0); z-index: 3; }
-.prison-playing-card:nth-child(4) { transform: rotate(3deg) translateY(0); z-index: 4; }
-.prison-playing-card:nth-child(5) { transform: rotate(9deg) translateY(9px); z-index: 5; }
-.prison-playing-card:nth-child(6) { transform: rotate(15deg) translateY(28px); z-index: 6; }
+/* The left-hand cards sit above the cards to their right, keeping both photographs visible. */
+.prison-playing-card:nth-child(1) { transform: rotate(-15deg) translateY(28px); z-index: 6; }
+.prison-playing-card:nth-child(2) { transform: rotate(-9deg) translateY(9px); z-index: 5; }
+.prison-playing-card:nth-child(3) { transform: rotate(-3deg) translateY(0); z-index: 4; }
+.prison-playing-card:nth-child(4) { transform: rotate(3deg) translateY(0); z-index: 3; }
+.prison-playing-card:nth-child(5) { transform: rotate(9deg) translateY(9px); z-index: 2; }
+.prison-playing-card:nth-child(6) { transform: rotate(15deg) translateY(28px); z-index: 1; }
 .prison-playing-card:hover,
 .prison-playing-card:focus-visible {
-  transform: translateY(-18px) rotate(0deg) scale(1.045);
+  transform: translateY(-20px) rotate(0deg) scale(1.055);
   z-index: 20;
 }
 .prison-playing-card:focus-visible {
@@ -65,6 +70,7 @@ Explore the cards below. Select a card to turn it over and learn more.
 }
 .prison-playing-card-inner {
   position: relative;
+  display: block;
   width: 100%;
   height: 100%;
   transition: transform 650ms cubic-bezier(.2,.7,.2,1);
@@ -80,12 +86,13 @@ Explore the cards below. Select a card to turn it over and learn more.
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
-  padding: 16px 13px;
+  box-sizing: border-box;
+  padding: 19px 16px;
   border: 5px double var(--sage, #788b72);
-  border-radius: 13px;
+  border-radius: 14px;
   background: #fbfaf5;
   color: #252820;
-  box-shadow: 0 5px 13px rgba(0,0,0,.17);
+  box-shadow: 0 7px 17px rgba(0,0,0,.19);
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
   overflow: hidden;
@@ -94,15 +101,15 @@ Explore the cards below. Select a card to turn it over and learn more.
   content: "✦";
   position: absolute;
   color: var(--sage, #788b72);
-  font-size: 19px;
+  font-size: 21px;
 }
-.prison-card-front::before { top: 8px; left: 12px; }
-.prison-card-front::after { right: 12px; bottom: 8px; }
+.prison-card-front::before { top: 10px; left: 14px; }
+.prison-card-front::after { right: 14px; bottom: 10px; }
 .prison-card-corner {
   align-self: flex-start;
   color: #596b52;
   font-family: Georgia, serif;
-  font-size: 19px;
+  font-size: 22px;
   line-height: 1;
   font-weight: bold;
 }
@@ -110,15 +117,16 @@ Explore the cards below. Select a card to turn it over and learn more.
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 132px;
-  height: 132px;
-  margin: 8px 0;
+  width: 166px;
+  height: 166px;
+  flex: 0 0 166px;
+  margin: 9px 0;
   border: 1px solid rgba(89,107,82,.55);
   border-radius: 50%;
   background: radial-gradient(circle, #f8f6ec 0%, #e6e9dc 72%, #d7ddcb 100%);
   color: #52654b;
   font-family: Georgia, serif;
-  font-size: 62px;
+  font-size: 76px;
   line-height: 1;
   overflow: hidden;
 }
@@ -137,44 +145,47 @@ Explore the cards below. Select a card to turn it over and learn more.
   margin: 0;
   text-align: center;
   font-family: Georgia, serif;
-  font-size: 1.15rem;
+  font-size: 1.28rem;
   line-height: 1.2;
 }
 .prison-card-hint {
   margin: 0;
   color: #66705e;
-  font-size: .76rem;
+  font-size: .8rem;
   letter-spacing: .08em;
   text-transform: uppercase;
 }
 .prison-card-back {
   transform: rotateY(180deg);
   justify-content: flex-start;
-  gap: 14px;
+  gap: 16px;
   background:
     linear-gradient(rgba(251,250,245,.95), rgba(251,250,245,.95)),
     repeating-linear-gradient(45deg, #dce2d3 0, #dce2d3 2px, #fbfaf5 2px, #fbfaf5 8px);
   text-align: center;
 }
-.prison-card-back h3 { margin-top: 8px; }
+.prison-card-back h3 { margin-top: 10px; }
 .prison-card-back p {
   margin: 0;
-  font-size: .91rem;
-  line-height: 1.42;
+  font-size: 1rem;
+  line-height: 1.48;
 }
 .prison-card-back .prison-card-hint {
   margin-top: auto;
   align-self: center;
 }
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
   .prison-card-deck {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
-    padding: 12px 0 24px;
+    gap: 20px;
+    max-width: 850px;
+    padding: 18px 8px 28px;
   }
   .prison-playing-card {
-    height: 285px;
+    width: 100%;
+    min-width: 0;
+    height: 340px;
     margin: 0;
     transform: none !important;
   }
@@ -183,13 +194,13 @@ Explore the cards below. Select a card to turn it over and learn more.
     transform: translateY(-7px) !important;
   }
 }
-@media (max-width: 560px) {
-  .prison-card-deck { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
-  .prison-playing-card { height: 265px; }
-  .prison-card-face { padding: 13px 9px; }
-  .prison-card-art { width: 108px; height: 108px; font-size: 50px; }
-  .prison-card-front h3, .prison-card-back h3 { font-size: 1rem; }
-  .prison-card-back p { font-size: .82rem; }
+@media (max-width: 650px) {
+  .prison-card-deck { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .prison-playing-card { height: 300px; }
+  .prison-card-face { padding: 14px 9px; }
+  .prison-card-art { width: 116px; height: 116px; flex-basis: 116px; font-size: 54px; }
+  .prison-card-front h3, .prison-card-back h3 { font-size: 1.02rem; }
+  .prison-card-back p { font-size: .84rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .prison-playing-card, .prison-playing-card-inner { transition: none; }
