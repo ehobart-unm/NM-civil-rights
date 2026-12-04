@@ -10,12 +10,10 @@ thumbnail-position: top
 thumbnail-zoom: 1.3
 ---
 
-# Prisoner complaints
-
+Prisoner complaints
 Events leading up to the riot
 
-
-_Duran v. Apodaca_ (1977):  Dwight Duran, an inmate filed a class-action civil rights lawsuit (Duran v. Apodaca) challenging the unconstitutional actions at the Penitentiary of New Mexico. The ACLU's National Prison Project joined the case in 1978
+Duran v. Apodaca (1977): Dwight Duran, an inmate, filed a class-action civil rights lawsuit challenging unconstitutional actions at the Penitentiary of New Mexico. The ACLU's National Prison Project joined the case in 1978.
 <div class="justice-unit" markdown="1">The People and Events Behind Prison Reform
 Explore the cards below. Select a card to turn it over and learn more.
 <style>
@@ -356,21 +354,41 @@ The partial consent decree was filed on April 18, 1979. Both Duran and the state
 </ul></div><div class="story-box"><h3>The Terms of the final order</h3><p>
 The final consent decree ordered that all inmates in the penitentiary on or at any point after June 12, 1980, would be subject to the terms of the decree. This meant that the Duran Decree changed life for subsequent inmates in the New Mexico prison system for the better. The decree did not apply to minimum-security prisons.
 </p></div>Afterwards
-<h3>References</h3><p>
-Behnken, Brian D. <i>Brown and Blue</i>. University of North Carolina Press, 2025.
-</p>
-<p>
-<i>Duran v. Apodaca</i>. Partial Consent Decree (Agreement; Joint Request; Order), April 18, 1979. Retrieved from
-<a href="https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/4137.pdf" target="_blank" rel="noopener noreferrer">the University of Michigan Civil Rights Litigation Clearinghouse</a>.
-</p>
-<p>
-<i>Duran v. Apodaca</i>. Final Consent Decree, July 1980. Retrieved from
-<a href="https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/4180.pdf" target="_blank" rel="noopener noreferrer">the University of Michigan Civil Rights Litigation Clearinghouse</a>.
-</p>
-<p>
-KOAT. “Images: History from the 1980 New Mexico Prison Riot.”
-<a href="https://www.koat.com/article/images-history-from-the-1980-new-mexico-prison-riot/5007794" target="_blank" rel="noopener noreferrer">KOAT</a>. Original source for the prison-riot photograph; image cleaned, sharpened, and enlarged for this website with ChatGPT (OpenAI), December 4, 2026.
-</p>
-<p>
-OpenAI. “Special Master.” AI-generated illustration created with ChatGPT, December 4, 2026.
-</p>
+<div class="references">  <strong>References</strong>
+  <p>
+    Behnken, Brian D. <em>Brown and Blue</em>. University of North Carolina
+    Press, 2025.
+  </p>  <p>
+    <em>Duran v. Apodaca</em>. Partial Consent Decree (Agreement; Joint
+    Request; Order), April 18, 1979. University of Michigan Civil Rights
+    Litigation Clearinghouse.
+    <a href="https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/4137.pdf"
+       target="_blank" rel="noopener noreferrer">
+      Read the decree (PDF).
+    </a>
+  </p>  <p>
+    <em>Duran v. Apodaca</em>. Final Consent Decree, July 1980. University
+    of Michigan Civil Rights Litigation Clearinghouse.
+    <a href="https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/4180.pdf"
+       target="_blank" rel="noopener noreferrer">
+      Read the decree (PDF).
+    </a>
+  </p>  <p>
+    KOAT. “Images: History from the 1980 New Mexico Prison Riot.”
+    <a href="https://www.koat.com/article/images-history-from-the-1980-new-mexico-prison-riot/5007794"
+       target="_blank" rel="noopener noreferrer">
+      View the photograph collection.
+    </a>
+    Original source for the prison-riot photograph; image cleaned,
+    sharpened, and enlarged for this website with ChatGPT (OpenAI),
+    December 4, 2026.
+  </p>  <p>
+    OpenAI. “Special Master.” AI-generated illustration created with
+    ChatGPT, December 4, 2026.
+  </p></div><div class="page-navigation">
+  <a href="{{ '/justice/' | relative_url }}" class="next-page-button">
+    &larr; Previous Page: Environmental Justice
+  </a>  <a href="{{ '/docs/' | relative_url }}" class="next-page-button">
+    Next Page: References &rarr;
+  </a>
+</div>
