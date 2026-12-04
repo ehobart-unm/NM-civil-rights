@@ -276,7 +276,9 @@ Explore the cards below. Select a card to turn it over and learn more.
     <span class="prison-playing-card-inner">
       <span class="prison-card-face prison-card-front">
         <span class="prison-card-corner">⚖︎</span>
-        <span class="prison-card-art" aria-hidden="true">§</span>
+        <span class="prison-card-art">
+          <img class="prison-card-photo-contain" src="{{ '/assets/images/decree.jpg' | relative_url }}" alt="The Duran consent decree document">
+        </span>
         <h3>The Duran Consent Decree</h3>
         <span class="prison-card-hint">Click to turn</span>
       </span>
@@ -291,7 +293,9 @@ Explore the cards below. Select a card to turn it over and learn more.
     <span class="prison-playing-card-inner">
       <span class="prison-card-face prison-card-front">
         <span class="prison-card-corner">⚖︎</span>
-        <span class="prison-card-art" aria-hidden="true">⚖</span>
+        <span class="prison-card-art">
+          <img class="prison-card-photo-contain" src="{{ '/assets/images/master.jpg' | relative_url }}" alt="Illustration representing the Special Master reviewing court documents">
+        </span>
         <h3>The Special Master</h3>
         <span class="prison-card-hint">Click to turn</span>
       </span>
@@ -356,10 +360,17 @@ The final consent decree ordered that all inmates in the penitentiary on or at a
 Behnken, Brian D. <i>Brown and Blue</i>. University of North Carolina Press, 2025.
 </p>
 <p>
-1979 partial consent decree in the case, retrieved from
-<a href="https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/4137.pdf" target="_blank" rel="noopener noreferrer">the original PDF</a>.
+<i>Duran v. Apodaca</i>. Partial Consent Decree (Agreement; Joint Request; Order), April 18, 1979. Retrieved from
+<a href="https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/4137.pdf" target="_blank" rel="noopener noreferrer">the University of Michigan Civil Rights Litigation Clearinghouse</a>.
 </p>
 <p>
-Final consent decree in the case, retrieved from
-<a href="https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/4180.pdf" target="_blank" rel="noopener noreferrer">the original PDF</a>.
+<i>Duran v. Apodaca</i>. Final Consent Decree, July 1980. Retrieved from
+<a href="https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/4180.pdf" target="_blank" rel="noopener noreferrer">the University of Michigan Civil Rights Litigation Clearinghouse</a>.
+</p>
+<p>
+KOAT. “Images: History from the 1980 New Mexico Prison Riot.”
+<a href="https://www.koat.com/article/images-history-from-the-1980-new-mexico-prison-riot/5007794" target="_blank" rel="noopener noreferrer">KOAT</a>. Original source for the prison-riot photograph; image cleaned, sharpened, and enlarged for this website with ChatGPT (OpenAI), December 4, 2026.
+</p>
+<p>
+OpenAI. “Special Master.” AI-generated illustration created with ChatGPT, December 4, 2026.
 </p>
