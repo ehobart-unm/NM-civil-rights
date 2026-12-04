@@ -8,8 +8,8 @@ position: 2
 summary: This page is devoted to the Civil Rights story in Education - how did educators fight for Civil Rights in New Mexico?
 thumbnail: /assets/images/service-pnp-ggbain-36100-36127vOtero-Warren.jpg
 ---
-Educators who made a difference
-New Mexico Educators
+##New Mexico Educators
+---
 Education is a core tenet of our civil rights in New Mexico.  Without these pioneers, our education system would be lacking.  This page is dedicated to those that have made a difference by advocating for or promoting civil rights.
 <p>In territorial New Mexico, public schools were instruments of learning, as in the other territories in American history, but with the effort to 'Americanize' the people of New Mexico, the curriculum was similar to that taught in American schools in the East, with a focus on places like New England and the Atlantic states.
 </p>
@@ -77,6 +77,10 @@ The lawsuit shows why the Córdova sisters are Civil Rights activists.  This cas
   </div></div><div class="references">
   <strong>References</strong>
   <p>
+    Hobart, Eric. <em>Adelina (Nina) Otero-Warren, 1881–1965: Educator,
+    Politician, Civil Rights Activist for Nuevomexicanos</em>.
+    Unpublished manuscript, 2026.
+  </p>  <p>
     Hill, David. “Sisters in Arms.” <em>Teacher Magazine</em>,
     September 1997. Reprinted by Civil Rights Teaching.
     Accessed November 19, 2026.
