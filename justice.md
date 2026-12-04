@@ -469,6 +469,41 @@ thumbnail: /assets/images/trinity.jpg
       </p>
     </div>
   </div>
+</article><!-- Don Hancock, Director, 1975–Present -->
+<article class="timeline-event">
+  <time class="timeline-date" datetime="1975">
+    1975–Present
+  </time>
+  <div class="timeline-connector">
+    <span class="timeline-marker"></span>
+  </div>
+  <div class="timeline-content">
+    <h3>Don Hancock, Director</h3>
+    <p>
+      Don Hancock has served as director of the Nuclear Waste Program at
+      SRIC and as the SRIC administrator since 1975, throughout the life
+      of the WIPP project.
+    </p>
+    <img
+      src="{{ '/assets/images/SRIC.jpg' | relative_url }}"
+      alt="Don Hancock and the Southwest Research and Information Center"
+      class="timeline-image">
+    <p class="timeline-image-caption">
+      Don Hancock. Photograph courtesy of
+      <a href="https://sric.org/staff/"
+         target="_blank" rel="noopener noreferrer">
+        Southwest Research and Information Center (SRIC)
+      </a>.
+    </p>
+    <div class="story-box">
+      <h3>Don Hancock</h3>
+      <p>
+        Don Hancock is the director of the Nuclear Waste Program at SRIC
+        and the SRIC administrator. He has held this role since 1975,
+        throughout the life of the WIPP project. He has published many pieces on nuclear safety and nuclear waste in the last half-century.  These include a 1997 treatise titled <i>WIPP - Why it's still unsafe</i> and 2019 written testimony submitted to the U.S. House Oversight and Reform Committee.
+      </p>
+    </div>
+  </div>
 </article><!-- First Transuranic Waste Shipment Arrives, March 26, 1999 -->
 <article class="timeline-event">
   <time class="timeline-date" datetime="1999-03-26">
@@ -508,55 +543,47 @@ thumbnail: /assets/images/trinity.jpg
   </div>
 </div><!-- REFERENCES -->
 <div class="references">
-  <strong>References</strong>  <p>
-    Seyl, Emily. “Striking New Views of the First Atomic Bomb Test:
-    Forgotten Photos of the Trinity Detonation Show the Immensity
-    of the Project.” <em>IEEE Spectrum</em>, May 15, 2026.
-    <a href="https://spectrum.ieee.org/trinity-nuclear-test"
-       target="_blank" rel="noopener noreferrer">
-      Trinity nuclear test photographs.
-    </a>
-  </p>  <p>
-    National WWII Museum.
-    <a href="https://www.nationalww2museum.org/war/articles/trinity-why-it-really-mattered"
-       target="_blank" rel="noopener noreferrer">
-      “Trinity: Why It Really Mattered.”
-    </a>
-  </p>  <p>
-    Tularosa Basin Downwinders Consortium.
-    <a href="https://www.trinitydownwinders.com/"
-       target="_blank" rel="noopener noreferrer">
-      Tularosa Downwinders.
-    </a>
-  </p>  <p>
-    Physicians for Social Responsibility.
-    <a href="https://psr.org/democrat-and-republican-lawmakers-join-forces-to-say-expand-the-radiation-exposure-compensation-act/"
-       target="_blank" rel="noopener noreferrer">
-      Democrat and Republican lawmakers join forces to say expand the
-      Radiation Exposure Compensation Act.
-    </a>
-  </p>  <p>
-    Finley, Bruce. “Gold King Mine: Inspector General Clears EPA.”
-    <em>The Denver Post</em>, June 12, 2017.
-    <a href="https://www.denverpost.com/2017/06/12/gold-king-mine-inspector-general-clears-epa/"
+  <strong>References</strong>
+  <p>
+    Columbia University, Center on Global Energy Policy. “The Waste
+    Isolation Pilot Plant Completes 25 Years of Operation.”
+    <a href="https://www.energypolicy.columbia.edu/the-waste-isolation-pilot-plant-completes-25-years-of-operation/"
        target="_blank" rel="noopener noreferrer">
       Read the article.
     </a>
-  </p>  <p>
-    New Mexico Women.
-    <a href="https://newmexicowomen.org/our-board/kate-ferlic-2-224x300-2/"
-       target="_blank" rel="noopener noreferrer">
-      “Kate Ferlic.”
-    </a>
-    Accessed December 3, 2026.
-  </p>  <p>
+  </p>
+  <p>
     CourtListener.
     <a href="https://www.courtlistener.com/docket/6506557/parties/in-re-gold-king-mine-release-in-san-juan-county-colorado-on-august-5/"
        target="_blank" rel="noopener noreferrer">
       “In re Gold King Mine Release in San Juan County, Colorado on August 5.”
     </a>
     Docket entry documenting the April 4, 2018 filing.
-  </p>  <p>
+  </p>
+  <p>
+    Finley, Bruce. “Gold King Mine: Inspector General Clears EPA.”
+    <em>The Denver Post</em>, June 12, 2017.
+    <a href="https://www.denverpost.com/2017/06/12/gold-king-mine-inspector-general-clears-epa/"
+       target="_blank" rel="noopener noreferrer">
+      Read the article.
+    </a>
+  </p>
+  <p>
+    Hancock, Don. “Where Is Nuclear Waste Going—or Staying?”
+    <em>The Workbook</em> 20, no. 3 (Fall 1995).
+    <a href="https://sric.org/wp-content/uploads/2025/05/1995_Vol_20_3_WhereIsNuclearWasteGoing_OrStaying_13-1.pdf"
+       target="_blank" rel="noopener noreferrer">
+      Read the article (PDF).
+    </a>
+  </p>
+  <p>
+    High Country News. “Western Climate Litigants Keep Fighting.”
+    <a href="https://www.hcn.org/articles/western-climate-litigants-keep-fighting/"
+       target="_blank" rel="noopener noreferrer">
+      Read the article.
+    </a>
+  </p>
+  <p>
     Lohmann, Patrick. “NM Reaches $32M Settlement for 2015 Gold King
     Mine Spill That Turned the Animas River Yellow.”
     <em>Source New Mexico</em>, June 16, 2022.
@@ -564,39 +591,30 @@ thumbnail: /assets/images/trinity.jpg
        target="_blank" rel="noopener noreferrer">
       Read the article.
     </a>
-  </p>  <p>
-    High Country News. “Western Climate Litigants Keep Fighting.”
-    <a href="https://www.hcn.org/articles/western-climate-litigants-keep-fighting/"
-       target="_blank" rel="noopener noreferrer">
-      Read the article.
-    </a>
-  </p>  <p>
+  </p>
+  <p>
     Los Jardines Institute.
     <a href="https://losjardinesinstitute.org/"
        target="_blank" rel="noopener noreferrer">
       Official website.
     </a>
-  </p>  <p>
-    The Trust for Public Land. “Earth Day: Arturo Sandoval.”
-    <a href="https://www.tpl.org/blog/earth-day-arturo-sandoval"
+  </p>
+  <p>
+    National WWII Museum.
+    <a href="https://www.nationalww2museum.org/war/articles/trinity-why-it-really-mattered"
        target="_blank" rel="noopener noreferrer">
-      Read the article.
+      “Trinity: Why It Really Mattered.”
     </a>
-  </p>  <p>
-    Columbia University, Center on Global Energy Policy. “The Waste
-    Isolation Pilot Plant Completes 25 Years of Operation.”
-    <a href="https://www.energypolicy.columbia.edu/the-waste-isolation-pilot-plant-completes-25-years-of-operation/"
+  </p>
+  <p>
+    New Mexico Women.
+    <a href="https://newmexicowomen.org/our-board/kate-ferlic-2-224x300-2/"
        target="_blank" rel="noopener noreferrer">
-      Read the article.
+      “Kate Ferlic.”
     </a>
-  </p>  <p>
-    “29 Arrested in Protest at Nuclear Waste Site.” <em>The New York Times</em>,
-    September 8, 1981.
-    <a href="https://www.nytimes.com/1981/09/08/us/29-arrested-in-protest-at-nuclear-waste-site.html"
-       target="_blank" rel="noopener noreferrer">
-      Read the article.
-    </a>
-  </p>  <p>
+    Accessed December 3, 2026.
+  </p>
+  <p>
     NuclearActive.org. “WIPP Opened 25 Years Ago. It Was Supposed to Close
     Next Week.”
     <a href="https://nuclearactive.org/wipp-opened-25-years-ago-it-was-supposed-to-close-next-week/"
@@ -605,13 +623,56 @@ thumbnail: /assets/images/trinity.jpg
     </a>
   </p>
   <p>
-  Hancock, Don. “Where Is Nuclear Waste Going—or Staying?”
-  <em>The Workbook</em> 20, no. 3 (Fall 1995).
-  <a href="https://sric.org/wp-content/uploads/2025/05/1995_Vol_20_3_WhereIsNuclearWasteGoing_OrStaying_13-1.pdf"
-     target="_blank" rel="noopener noreferrer">
-    Read the article (PDF).
-  </a>
-</p>
+    “29 Arrested in Protest at Nuclear Waste Site.” <em>The New York Times</em>,
+    September 8, 1981.
+    <a href="https://www.nytimes.com/1981/09/08/us/29-arrested-in-protest-at-nuclear-waste-site.html"
+       target="_blank" rel="noopener noreferrer">
+      Read the article.
+    </a>
+  </p>
+  <p>
+    Physicians for Social Responsibility.
+    <a href="https://psr.org/democrat-and-republican-lawmakers-join-forces-to-say-expand-the-radiation-exposure-compensation-act/"
+       target="_blank" rel="noopener noreferrer">
+      Democrat and Republican lawmakers join forces to say expand the
+      Radiation Exposure Compensation Act.
+    </a>
+  </p>
+  <p>
+    Seyl, Emily. “Striking New Views of the First Atomic Bomb Test:
+    Forgotten Photos of the Trinity Detonation Show the Immensity
+    of the Project.” <em>IEEE Spectrum</em>, May 15, 2026.
+    <a href="https://spectrum.ieee.org/trinity-nuclear-test"
+       target="_blank" rel="noopener noreferrer">
+      Trinity nuclear test photographs.
+    </a>
+  </p>
+  <p>
+    Southwest Research and Information Center (SRIC).
+    <a href="https://sric.org/"
+       target="_blank" rel="noopener noreferrer">
+      Official website.
+    </a>
+    Staff information and photograph credit:
+    <a href="https://sric.org/staff/"
+       target="_blank" rel="noopener noreferrer">
+      SRIC staff.
+    </a>
+  </p>
+  <p>
+    The Trust for Public Land. “Earth Day: Arturo Sandoval.”
+    <a href="https://www.tpl.org/blog/earth-day-arturo-sandoval"
+       target="_blank" rel="noopener noreferrer">
+      Read the article.
+    </a>
+  </p>
+  <p>
+    Tularosa Basin Downwinders Consortium.
+    <a href="https://www.trinitydownwinders.com/"
+       target="_blank" rel="noopener noreferrer">
+      Tularosa Downwinders.
+    </a>
+  </p>
 </div><div class="page-navigation">
   <a href="{{ '/educator-rights/' | relative_url }}" class="next-page-button">
     &larr; Previous Page: Educator Rights
