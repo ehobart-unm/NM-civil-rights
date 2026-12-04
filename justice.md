@@ -613,6 +613,14 @@ Environmental Justice in New Mexico
       Read the article.
     </a>
   </p>
+  <p>
+  Hancock, Don. “Where Is Nuclear Waste Going—or Staying?”
+  <em>The Workbook</em> 20, no. 3 (Fall 1995).
+  <a href="https://sric.org/wp-content/uploads/2025/05/1995_Vol_20_3_WhereIsNuclearWasteGoing_OrStaying_13-1.pdf"
+     target="_blank" rel="noopener noreferrer">
+    Read the article (PDF).
+  </a>
+</p>
 </div><div class="page-navigation">
   <a href="{{ '/educator-rights/' | relative_url }}" class="next-page-button">
     &larr; Previous Page: Educator Rights
