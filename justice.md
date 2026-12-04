@@ -226,7 +226,7 @@ thumbnail: /assets/images/trinity.jpg
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
   </div>  <div class="timeline-content"><h3>Kate Ferlic Files Lawsuit Against the EPA</h3>
-<p>Ferlic filed the lawsuit on behalf of the farmers and ranchers impacted by the spill on August 3, 2018.</p>
+<p></p>
 <img
   src="{{ '/assets/images/ferlic.jpg' | relative_url }}"
   alt="Santa Fe attorney Kate Ferlic"
@@ -500,7 +500,7 @@ thumbnail: /assets/images/trinity.jpg
       <p>
         Don Hancock is the director of the Nuclear Waste Program at SRIC
         and the SRIC administrator. He has held this role since 1975,
-        throughout the life of the WIPP project. He has published many pieces on nuclear safety and nuclear waste in the last half-century.  These include a 1997 treatise titled <i>WIPP - Why it's still unsafe</i> and 2019 written testimony submitted to the U.S. House Oversight and Reform Committee.
+        throughout the life of the WIPP project.
       </p>
     </div>
   </div>
@@ -577,6 +577,9 @@ thumbnail: /assets/images/trinity.jpg
     </a>
   </p>
   <p>
+    Hobart, Eric. <em>The Tularosa Downwinders: Their Impact on New Mexico
+    Civil Rights</em>. Unpublished manuscript, 2026.
+  </p>  <p>
     High Country News. “Western Climate Litigants Keep Fighting.”
     <a href="https://www.hcn.org/articles/western-climate-litigants-keep-fighting/"
        target="_blank" rel="noopener noreferrer">
