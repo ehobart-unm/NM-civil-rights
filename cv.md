@@ -21,17 +21,20 @@ The People and Events Behind Prison Reform
 Explore the cards below. Select a card to turn it over and learn more.
 <style>
 .prison-card-deck {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
-  gap: 20px;
-  margin: 28px 0 42px;
-  perspective: 1200px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 48px 18px 34px;
+  margin: 18px auto 42px;
+  perspective: 1400px;
+  isolation: isolate;
 }
 .prison-playing-card {
   appearance: none;
   display: block;
-  width: 100%;
-  height: 290px;
+  flex: 0 1 205px;
+  min-width: 0;
+  height: 300px;
   padding: 0;
   border: 0;
   border-radius: 13px;
@@ -40,10 +43,25 @@ Explore the cards below. Select a card to turn it over and learn more.
   text-align: left;
   cursor: pointer;
   perspective: 1000px;
+  position: relative;
+  margin: 0 -27px;
+  transform-origin: 50% 100%;
+  transition: transform 250ms ease, filter 250ms ease;
+}
+.prison-playing-card:nth-child(1) { transform: rotate(-15deg) translateY(28px); z-index: 1; }
+.prison-playing-card:nth-child(2) { transform: rotate(-9deg) translateY(9px); z-index: 2; }
+.prison-playing-card:nth-child(3) { transform: rotate(-3deg) translateY(0); z-index: 3; }
+.prison-playing-card:nth-child(4) { transform: rotate(3deg) translateY(0); z-index: 4; }
+.prison-playing-card:nth-child(5) { transform: rotate(9deg) translateY(9px); z-index: 5; }
+.prison-playing-card:nth-child(6) { transform: rotate(15deg) translateY(28px); z-index: 6; }
+.prison-playing-card:hover,
+.prison-playing-card:focus-visible {
+  transform: translateY(-18px) rotate(0deg) scale(1.045);
+  z-index: 20;
 }
 .prison-playing-card:focus-visible {
   outline: 3px solid var(--sage, #788b72);
-  outline-offset: 5px;
+  outline-offset: 6px;
 }
 .prison-playing-card-inner {
   position: relative;
@@ -102,6 +120,18 @@ Explore the cards below. Select a card to turn it over and learn more.
   font-family: Georgia, serif;
   font-size: 62px;
   line-height: 1;
+  overflow: hidden;
+}
+.prison-card-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.prison-card-art img.prison-card-photo-contain {
+  object-fit: contain;
+  padding: 9px;
+  box-sizing: border-box;
 }
 .prison-card-front h3, .prison-card-back h3 {
   margin: 0;
@@ -136,10 +166,24 @@ Explore the cards below. Select a card to turn it over and learn more.
   margin-top: auto;
   align-self: center;
 }
-@media (prefers-reduced-motion: reduce) {
-  .prison-playing-card-inner { transition: none; }
+@media (max-width: 900px) {
+  .prison-card-deck {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    padding: 12px 0 24px;
+  }
+  .prison-playing-card {
+    height: 285px;
+    margin: 0;
+    transform: none !important;
+  }
+  .prison-playing-card:hover,
+  .prison-playing-card:focus-visible {
+    transform: translateY(-7px) !important;
+  }
 }
-@media (max-width: 520px) {
+@media (max-width: 560px) {
   .prison-card-deck { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
   .prison-playing-card { height: 265px; }
   .prison-card-face { padding: 13px 9px; }
@@ -147,11 +191,16 @@ Explore the cards below. Select a card to turn it over and learn more.
   .prison-card-front h3, .prison-card-back h3 { font-size: 1rem; }
   .prison-card-back p { font-size: .82rem; }
 }
+@media (prefers-reduced-motion: reduce) {
+  .prison-playing-card, .prison-playing-card-inner { transition: none; }
+}
 </style><div class="prison-card-deck" aria-label="Interactive cards about New Mexico prison reform">  <button class="prison-playing-card" type="button" aria-pressed="false" aria-label="Dwight Duran. Turn card to read more.">
     <span class="prison-playing-card-inner">
       <span class="prison-card-face prison-card-front">
         <span class="prison-card-corner">A ♠</span>
-        <span class="prison-card-art" aria-hidden="true">D</span>
+        <span class="prison-card-art">
+          <img src="{{ '/assets/images/Duran.jpg' | relative_url }}" alt="Photograph of Dwight Duran">
+        </span>
         <h3>Dwight Duran</h3>
         <span class="prison-card-hint">Click to turn</span>
       </span>
@@ -166,7 +215,9 @@ Explore the cards below. Select a card to turn it over and learn more.
     <span class="prison-playing-card-inner">
       <span class="prison-card-face prison-card-front">
         <span class="prison-card-corner">K ♥</span>
-        <span class="prison-card-art" aria-hidden="true">♥</span>
+        <span class="prison-card-art">
+          <img class="prison-card-photo-contain" src="{{ '/assets/images/aclu.jpg' | relative_url }}" alt="ACLU National Prison Project image">
+        </span>
         <h3>ACLU National Prison Project</h3>
         <span class="prison-card-hint">Click to turn</span>
       </span>
