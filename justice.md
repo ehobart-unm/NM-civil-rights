@@ -13,6 +13,7 @@ class="left"
 width="45%"
 caption="The Trinity site .016 seconds after detonation. Photograph courtesy of IEEE Spectrum."
 image-path="/assets/images/mushroom.jpg"
+/p/ The Trinity explosion was one example of the types of human-made environmental disasters that befell New Mexico in the twentieth century.  On this page, we will explore four categories of disasters - all related to human caused problems.</p>
 %}
 
 Environmental Justice in New Mexico
@@ -394,8 +395,127 @@ Environmental Justice in New Mexico
   </div>
 </article><!-- Add the third Air Quality event here -->
   </div>
-</div><!-- NUCLEAR WASTE STORAGE SECTION WILL GO HERE -->
-<span id="nuclear-waste-storage"></span><!-- REFERENCES -->
+</div><!-- NUCLEAR WASTE DISPOSAL -->
+<div class="justice-unit" id="nuclear-waste-storage">
+  <h2>Nuclear Waste Disposal in New Mexico</h2>
+  <p>
+    The United States had been grappling with a solution for how to store
+    byproducts and waste materials from nuclear work for years. In the
+    1970s, a site in southeastern New Mexico was identified as a repository
+    for this waste. The Carter administration approved the concept and
+    requested funding for the Waste Isolation Pilot Plant (better known as
+    WIPP).
+  </p>
+  <h3>Historical Timeline</h3>
+  <div class="historical-timeline"><!-- WIPP Approval, December 1979 -->
+<article class="timeline-event">
+  <time class="timeline-date" datetime="1979-12">
+    December 1979
+  </time>
+  <div class="timeline-connector">
+    <span class="timeline-marker"></span>
+  </div>
+  <div class="timeline-content">
+    <h3>WIPP Approval</h3>
+    <p>
+      The Carter administration approved the concept for a deep geological
+      repository in southeastern New Mexico and requested funding for WIPP.
+    </p>
+    <img
+      src="{{ '/assets/images/wipp_diagram.jpg' | relative_url }}"
+      alt="Diagram of the Waste Isolation Pilot Plant underground repository"
+      class="timeline-image">
+    <p class="timeline-image-caption">
+      Image courtesy of
+      <a href="https://www.energypolicy.columbia.edu/the-waste-isolation-pilot-plant-completes-25-years-of-operation/"
+         target="_blank" rel="noopener noreferrer">
+        Columbia University
+      </a>.
+    </p>
+    <div class="story-box">
+      <h3>WIPP Development</h3>
+      <p>
+        The WIPP facility was built as a site to house radioactive
+        materials, such as rags, sludge, protective clothing, or soil
+        contaminated with radioactive byproducts. The facility reaches
+        2,150 feet below the Earth's surface and has received nuclear
+        waste for more than 25 years.
+      </p>
+    </div>
+  </div>
+</article>
+
+<!-- WIPP Protests, September 1981 -->
+<article class="timeline-event">
+  <time class="timeline-date" datetime="1981-09">
+    September 1981
+  </time>
+  <div class="timeline-connector">
+    <span class="timeline-marker"></span>
+  </div>
+  <div class="timeline-content">
+    <h3>WIPP Protests</h3>
+    <p>
+      Demonstrators in Eddy County, New Mexico, protested the proposed
+      nuclear waste disposal site.
+    </p>
+    <img
+      src="{{ '/assets/images/wipp_protest.jpg' | relative_url }}"
+      alt="Protest against the proposed Waste Isolation Pilot Plant"
+      class="timeline-image">
+    <p class="timeline-image-caption">
+      Photograph courtesy of Getty Images.
+    </p>
+    <div class="story-box">
+      <h3>WIPP Protests</h3>
+      <p>
+        In September 1981, <em>The New York Times</em> reported on a
+        demonstration in Eddy County, New Mexico, protesting the proposed
+        nuclear waste disposal site. Opposition to the site had begun
+        in the 1970s and continued well into the 1990s.
+      </p>
+    </div>
+  </div>
+</article>
+
+<!-- First Transuranic Waste Shipment Arrives, March 26, 1999 -->
+<article class="timeline-event">
+  <time class="timeline-date" datetime="1999-03-26">
+    March 26, 1999
+  </time>
+  <div class="timeline-connector">
+    <span class="timeline-marker"></span>
+  </div>
+  <div class="timeline-content">
+    <h3>First Shipment of Transuranic Waste Arrives at WIPP</h3>
+    <p>
+      WIPP began receiving transuranic waste, becoming the first U.S.
+      deep geological repository for this type of waste.
+    </p>
+    <img
+      src="{{ '/assets/images/WIPP.jpg' | relative_url }}"
+      alt="Waste Isolation Pilot Plant facility"
+      class="timeline-image">
+    <p class="timeline-image-caption">
+      Image courtesy of
+      <a href="https://nuclearactive.org/wipp-opened-25-years-ago-it-was-supposed-to-close-next-week/"
+         target="_blank" rel="noopener noreferrer">
+        NuclearActive.org
+      </a>.
+    </p>
+    <div class="story-box">
+      <h3>WIPP Opens</h3>
+      <p>
+        The site opened as the first facility in the United States designed
+        to store transuranic waste. During its first 25 years of operation,
+        there were 21 traffic accidents associated with WIPP, while
+        transport vehicles traveled more than 16 million miles.
+      </p>
+    </div>
+  </div>
+</article>
+  </div>
+</div><!-- REFERENCES -->
 <div class="references">
   <strong>References</strong>  <p>
     Seyl, Emily. “Striking New Views of the First Atomic Bomb Test:
@@ -468,6 +588,27 @@ Environmental Justice in New Mexico
   </p>  <p>
     The Trust for Public Land. “Earth Day: Arturo Sandoval.”
     <a href="https://www.tpl.org/blog/earth-day-arturo-sandoval"
+       target="_blank" rel="noopener noreferrer">
+      Read the article.
+    </a>
+  </p>  <p>
+    Columbia University, Center on Global Energy Policy. “The Waste
+    Isolation Pilot Plant Completes 25 Years of Operation.”
+    <a href="https://www.energypolicy.columbia.edu/the-waste-isolation-pilot-plant-completes-25-years-of-operation/"
+       target="_blank" rel="noopener noreferrer">
+      Read the article.
+    </a>
+  </p>  <p>
+    “29 Arrested in Protest at Nuclear Waste Site.” <em>The New York Times</em>,
+    September 8, 1981.
+    <a href="https://www.nytimes.com/1981/09/08/us/29-arrested-in-protest-at-nuclear-waste-site.html"
+       target="_blank" rel="noopener noreferrer">
+      Read the article.
+    </a>
+  </p>  <p>
+    NuclearActive.org. “WIPP Opened 25 Years Ago. It Was Supposed to Close
+    Next Week.”
+    <a href="https://nuclearactive.org/wipp-opened-25-years-ago-it-was-supposed-to-close-next-week/"
        target="_blank" rel="noopener noreferrer">
       Read the article.
     </a>
