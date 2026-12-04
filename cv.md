@@ -352,6 +352,16 @@ The partial consent decree was filed on April 18, 1979. Both Duran and the state
   <li>Inmates were no longer required to sign a waiver of their right to object to the opening of their mail or to take action to ensure DOC compliance with constitutional standards for correspondence.</li>
 </ul></div><div class="story-box"><h3>The Terms of the final order</h3><p>
 The final consent decree ordered that all inmates in the penitentiary on or at any point after June 12, 1980, would be subject to the terms of the decree. This meant that the Duran Decree changed life for subsequent inmates in the New Mexico prison system for the better. The decree did not apply to minimum-security prisons.
+  <ul>
+    <li>- Food services and nutrition</li>
+    <li> -Physical facilities and living conditions. </li>
+<li>- Medical and mental health care</li>
+<li>- Inmate correspondence and visitation</li>
+<li>- Access to legal resources.</li>
+<li>- Attorney visitation.</li>
+<li>- Other institutional practices affecting inmates' constitutional rights.</li>
+    <p><b>It is important to note that the riot did not result in the Duran Decree.  Duran was released from prison prior to the riot, and the decree was being worked on before the riot.</b></p>
+  </ul>
 </p></div>
 <div class="references">  <strong>References</strong>
   <p>
