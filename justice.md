@@ -24,26 +24,15 @@ thumbnail: /assets/images/trinity.jpg
     flex: 0 0 34px;
     color: var(--sage);
   }
-
-  /* Consistent body typography; captions and references retain their own styling. */
-  .justice-page p,
-  .justice-page li,
-  .justice-page .timeline-date,
-  .justice-page .timeline-content {
-    font-family: inherit;
-    font-size: 1rem;
-    line-height: 1.6;
-  }
-
-  .justice-page h2,
-  .justice-page h3 {
-    font-family: inherit;
-    line-height: 1.3;
-  }
-
 </style>
-<div class="justice-page">
-<h3>New Mexico is home to over 2 million people, and the advocates profiled here work to make sure it stays as clean and healthy as possible for people and wildlife.</h3><div class="story-box">
+<h3>New Mexico is home to over 2 million people, and the advocates profiled here work to make sure it stays as clean and healthy as possible for people and wildlife.</h3>{% include images/figure.html class="left" width="45%" caption="The Trinity site .016 seconds after detonation. Photograph courtesy of IEEE Spectrum." image-path="/assets/images/mushroom.jpg" %}
+<p>
+  The Trinity explosion was one example of the types of human-made
+  environmental disasters that befell New Mexico in the twentieth century.
+  On this page, we will explore four categories of disasters - all related
+  to human caused problems.
+</p>
+<div class="story-box">
   <h3>Environmental Justice Needs in New Mexico</h3>
   <ul style="list-style: none; padding-left: 0; margin: 0;">
     <li style="display: flex; align-items: center; gap: 14px; margin: 14px 0;">
@@ -87,17 +76,7 @@ thumbnail: /assets/images/trinity.jpg
       </a>
     </li>
   </ul>
-  <p style="text-align: right; font-size: 0.9em; font-style: italic; margin: 18px 0 0;">
-    The icons and descriptions above are clickable. Select one to jump to that section.
-  </p>
-</div><!-- Environmental Justice Needs story box -->{% include images/figure.html class="left" width="45%" caption="The Trinity site .016 seconds after detonation. Photograph courtesy of IEEE Spectrum." image-path="/assets/images/mushroom.jpg" %}
-<p>
-  The Trinity explosion was one example of the types of human-made
-  environmental disasters that befell New Mexico in the twentieth century.
-  On this page, we will explore four categories of disasters - all related
-  to human caused problems.
-</p>
-<!-- NUCLEAR ENVIRONMENTAL JUSTICE --><div class="justice-unit">
+</div><!-- NUCLEAR ENVIRONMENTAL JUSTICE --><div class="justice-unit">
   <h2 id="nuclear-justice" class="justice-section-heading">
     <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="24" cy="24" r="4" />
@@ -112,7 +91,7 @@ thumbnail: /assets/images/trinity.jpg
     July 16, 1945 — 5:46 a.m. Mountain War Time
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 12em 150px 2.8em auto;"><h3>The World Enters the Nuclear Age</h3>
+  </div>  <div class="timeline-content"><h3>The World Enters the Nuclear Age</h3>
 <p>Photo of the atomic bomb explosion at the Trinity site.</p><img
   src="{{ '/assets/images/trinity2.jpg' | relative_url }}"
   alt="The Trinity nuclear test explosion in New Mexico, July 16, 1945"
@@ -137,11 +116,11 @@ thumbnail: /assets/images/trinity.jpg
 </div>
   </div>
 </article><!-- Tularosa Basin Downwinders Consortium, 2005 -->
-<article class="timeline-event tina-cordova-event">  <time class="timeline-date" datetime="2005">
+<article class="timeline-event">  <time class="timeline-date" datetime="2005">
     2005 — New Mexico
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 12em 150px 2.8em auto;"><h3>Founding of the Tularosa Basin Downwinders Consortium</h3><p class="tina-cordova-description">
+  </div>  <div class="timeline-content"><h3>Founding of the Tularosa Basin Downwinders Consortium</h3><p>
   Tina Cordova and Fred Tyler founded the Tularosa Basin Downwinders
   Consortium in 2005 to advocate for people affected by radioactive
   fallout from the Trinity test.
@@ -173,7 +152,7 @@ thumbnail: /assets/images/trinity.jpg
     July 4, 2025 — RECA signed into law
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 12em 150px 2.8em auto;"><h3>Passage of the RECA Act</h3><p>
+  </div>  <div class="timeline-content"><h3>Passage of the RECA Act</h3><p>
   Congress passed legislation reauthorizing and expanding the
   Radiation Exposure Compensation Act in 2025.
 </p>
@@ -213,7 +192,7 @@ thumbnail: /assets/images/trinity.jpg
     August 5, 2015
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 11em 150px 2.8em auto;"><h3>The Gold King Mine Spill</h3><p>
+  </div>  <div class="timeline-content"><h3>The Gold King Mine Spill</h3><p>
   An EPA-led cleanup operation accidentally released approximately
   3 million gallons of contaminated mine water into Cement Creek,
   which flows into the Animas and San Juan Rivers.
@@ -246,11 +225,8 @@ thumbnail: /assets/images/trinity.jpg
     April 4, 2018
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 11em 150px 2.8em auto;"><h3>Kate Ferlic Files Lawsuit Against the EPA</h3>
-<p>
-  Ferlic filed the 2015 Gold King Mine spill on August 3, 2018 on behalf
-  of roughly 300 Navajo Nation Residents.
-</p>
+  </div>  <div class="timeline-content"><h3>Kate Ferlic Files Lawsuit Against the EPA</h3>
+<p></p>
 <img
   src="{{ '/assets/images/ferlic.jpg' | relative_url }}"
   alt="Santa Fe attorney Kate Ferlic"
@@ -277,7 +253,7 @@ thumbnail: /assets/images/trinity.jpg
     June 16, 2022
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 11em 150px 2.8em auto;"><h3>New Mexico and Navajo Nation Reach Settlements</h3><p>
+  </div>  <div class="timeline-content"><h3>New Mexico and Navajo Nation Reach Settlements</h3><p>
   New Mexico announced a $32 million settlement with the federal
   government over the Gold King Mine spill. The Navajo Nation
   separately reached a $31 million settlement.
@@ -322,7 +298,7 @@ thumbnail: /assets/images/trinity.jpg
     April 1970
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 5.2em 4.5em 150px 4.5em auto;"><h3>Earth Day Comes to New Mexico</h3>
+  </div>  <div class="timeline-content" style="display: grid; grid-template-rows: auto minmax(8em, max-content) 150px minmax(2.8em, max-content) auto;"><h3>Earth Day Comes to New Mexico</h3>
 <p></p>
 <img
   src="{{ '/assets/images/sandoval.jpg' | relative_url }}"
@@ -349,7 +325,7 @@ thumbnail: /assets/images/trinity.jpg
     May 2023
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 5.2em 4.5em 150px 4.5em auto;"><h3>Atencio v. State of New Mexico</h3><p>
+  </div>  <div class="timeline-content" style="display: grid; grid-template-rows: auto minmax(8em, max-content) 150px minmax(2.8em, max-content) auto;"><h3>Atencio v. State of New Mexico</h3><p>
   The New Mexico Supreme Court agreed to hear the case, with oral
   arguments scheduled for December 2026.
 </p>
@@ -379,7 +355,7 @@ thumbnail: /assets/images/trinity.jpg
     January 17, 2025
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 5.2em 4.5em 150px 4.5em auto;"><h3>US Environmental Protection Agency (EPA) Opens an Investigation into Clean Air and Its Impact on Minority Groups</h3><p>
+  </div>  <div class="timeline-content" style="display: grid; grid-template-rows: auto minmax(8em, max-content) 150px minmax(2.8em, max-content) auto;"><h3>US Environmental Protection Agency (EPA) Opens an Investigation into Clean Air and Its Impact on Minority Groups</h3><p>
   The Los Jardines Institute files a request with the EPA to examine
   Albuquerque air.
 </p>
@@ -433,7 +409,7 @@ thumbnail: /assets/images/trinity.jpg
   <div class="timeline-connector">
     <span class="timeline-marker"></span>
   </div>
-  <div class="timeline-content" style="grid-template-rows: 3.2em 9em 150px 2.8em auto;">
+  <div class="timeline-content">
     <h3>WIPP Approval</h3>
     <p>
       The Carter administration approved the concept for a deep geological
@@ -469,7 +445,7 @@ thumbnail: /assets/images/trinity.jpg
   <div class="timeline-connector">
     <span class="timeline-marker"></span>
   </div>
-  <div class="timeline-content" style="grid-template-rows: 3.2em 9em 150px 2.8em auto;">
+  <div class="timeline-content">
     <h3>WIPP Protests</h3>
     <p>
       Demonstrators in Eddy County, New Mexico, protested the proposed
@@ -501,7 +477,7 @@ thumbnail: /assets/images/trinity.jpg
   <div class="timeline-connector">
     <span class="timeline-marker"></span>
   </div>
-  <div class="timeline-content" style="grid-template-rows: 3.2em 9em 150px 2.8em auto;">
+  <div class="timeline-content">
     <h3>Don Hancock, Director</h3>
     <p>
       Don Hancock has served as director of the Nuclear Waste Program at
@@ -536,7 +512,7 @@ thumbnail: /assets/images/trinity.jpg
   <div class="timeline-connector">
     <span class="timeline-marker"></span>
   </div>
-  <div class="timeline-content" style="grid-template-rows: 3.2em 9em 150px 2.8em auto;">
+  <div class="timeline-content">
     <h3>First Shipment of Transuranic Waste Arrives at WIPP</h3>
     <p>
       WIPP began receiving transuranic waste, becoming the first U.S.
@@ -708,4 +684,3 @@ thumbnail: /assets/images/trinity.jpg
     Next Page: Prisoner Rights &rarr;
   </a>
 </div>
-</div><!-- /.justice-page -->
