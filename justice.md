@@ -210,7 +210,7 @@ thumbnail: /assets/images/trinity.jpg
     August 5, 2015
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content"><h3>The Gold King Mine Spill</h3><p>
+  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 9em 150px 2.8em auto;"><h3>The Gold King Mine Spill</h3><p>
   An EPA-led cleanup operation accidentally released approximately
   3 million gallons of contaminated mine water into Cement Creek,
   which flows into the Animas and San Juan Rivers.
@@ -243,7 +243,7 @@ thumbnail: /assets/images/trinity.jpg
     April 4, 2018
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content"><h3>Kate Ferlic Files Lawsuit Against the EPA</h3>
+  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 9em 150px 2.8em auto;"><h3>Kate Ferlic Files Lawsuit Against the EPA</h3>
 <p></p>
 <img
   src="{{ '/assets/images/ferlic.jpg' | relative_url }}"
@@ -271,7 +271,7 @@ thumbnail: /assets/images/trinity.jpg
     June 16, 2022
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content"><h3>New Mexico and Navajo Nation Reach Settlements</h3><p>
+  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 9em 150px 2.8em auto;"><h3>New Mexico and Navajo Nation Reach Settlements</h3><p>
   New Mexico announced a $32 million settlement with the federal
   government over the Gold King Mine spill. The Navajo Nation
   separately reached a $31 million settlement.
@@ -427,7 +427,7 @@ thumbnail: /assets/images/trinity.jpg
   <div class="timeline-connector">
     <span class="timeline-marker"></span>
   </div>
-  <div class="timeline-content">
+  <div class="timeline-content" style="grid-template-rows: 3.2em 9em 150px 2.8em auto;">
     <h3>WIPP Approval</h3>
     <p>
       The Carter administration approved the concept for a deep geological
@@ -463,7 +463,7 @@ thumbnail: /assets/images/trinity.jpg
   <div class="timeline-connector">
     <span class="timeline-marker"></span>
   </div>
-  <div class="timeline-content">
+  <div class="timeline-content" style="grid-template-rows: 3.2em 9em 150px 2.8em auto;">
     <h3>WIPP Protests</h3>
     <p>
       Demonstrators in Eddy County, New Mexico, protested the proposed
@@ -495,7 +495,7 @@ thumbnail: /assets/images/trinity.jpg
   <div class="timeline-connector">
     <span class="timeline-marker"></span>
   </div>
-  <div class="timeline-content">
+  <div class="timeline-content" style="grid-template-rows: 3.2em 9em 150px 2.8em auto;">
     <h3>Don Hancock, Director</h3>
     <p>
       Don Hancock has served as director of the Nuclear Waste Program at
@@ -530,7 +530,7 @@ thumbnail: /assets/images/trinity.jpg
   <div class="timeline-connector">
     <span class="timeline-marker"></span>
   </div>
-  <div class="timeline-content">
+  <div class="timeline-content" style="grid-template-rows: 3.2em 9em 150px 2.8em auto;">
     <h3>First Shipment of Transuranic Waste Arrives at WIPP</h3>
     <p>
       WIPP began receiving transuranic waste, becoming the first U.S.
