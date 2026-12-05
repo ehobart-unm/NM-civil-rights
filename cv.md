@@ -9,13 +9,16 @@ thumbnail: /assets/images/Riot aftermath.jpeg
 thumbnail-position: top
 thumbnail-zoom: 1.3
 ---
-##Prisoner complaints 
-Events leading up to the riot
-
-Duran v. Apodaca (1977): Dwight Duran, an inmate, filed a class-action civil rights lawsuit challenging unconstitutional actions at the Penitentiary of New Mexico. The ACLU's National Prison Project joined the case in 1978.
-<div class="justice-unit" markdown="1">The People and Events Behind Prison Reform
-Explore the cards below. Select a card to turn it over and learn more.
 <style>
+.prison-section-heading,
+.prison-card-section-heading {
+  text-align: center;
+}
+.prison-card-intro {
+  text-align: center;
+}
+</style><h2 class="prison-section-heading">Prisoner complaints: Events leading up to the riot</h2>Duran v. Apodaca (1977): Dwight Duran, an inmate, filed a class-action civil rights lawsuit challenging unconstitutional actions at the Penitentiary of New Mexico. The ACLU's National Prison Project joined the case in 1978.
+<div class="justice-unit" markdown="1"><h2 class="prison-card-section-heading">The People and Events Behind Prison Reform</h2><p class="prison-card-intro">Explore the cards below. Select a card to turn it over and learn more.</p><style>
 .prison-card-deck {
   display: flex;
   align-items: flex-start;
@@ -315,8 +318,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 });
-</script></div>Dwight Duran's complaints
-<div class="story-box">Duran was serving a four-year sentence for passing a $35 bad check when he decided to file his complaint.
+</script></div><h2 class="prison-section-heading">Dwight Duran's complaints</h2><div class="story-box">Duran was serving a four-year sentence for passing a $35 bad check when he decided to file his complaint.
 
 He had trained himself as a constitutional lawyer prior to submitting his handwritten request to sue the Department of Corrections.
 
@@ -328,8 +330,7 @@ His major concerns, as outlined in the complaint he filed, were:
   <li>Staffing was inadequate and insufficiently trained.</li>
   <li>Visitation and correspondence policies were unnecessarily harsh and restrictive, cutting off ties to friends and family.</li>
 </ul>
-</div>The "Old Main" prison
-<div class="story-box"><ul>
+</div><h2 class="prison-section-heading">The "Old Main" prison</h2><div class="story-box"><ul>
   <li>The prison was originally built in 1956 to replace the 1885 territorial prison. It was not expanded prior to Duran's arrival in 1976.</li>
   <li>In February 1980, the prison had a capacity of 850 prisoners, but it housed 1,100.</li>
 </ul><img
@@ -343,8 +344,7 @@ His major concerns, as outlined in the complaint he filed, were:
      target="_blank" rel="noopener noreferrer">
     New Mexico Department of Corrections
   </a>.
-</p></div>Consent Decrees
-
+</p></div><h2 class="prison-section-heading">Consent Decrees</h2>A partial consent decree was signed in 1979.
 <div class="story-box"><h3>The Terms of the partial consent order</h3><p>
 The partial consent decree was filed on April 18, 1979. Both Duran and the state of New Mexico agreed on immediate improvements:
 </p>
@@ -352,18 +352,7 @@ The partial consent decree was filed on April 18, 1979. Both Duran and the state
   <li>Inmates were no longer required to sign a waiver of their right to object to the opening of their mail or to take action to ensure DOC compliance with constitutional standards for correspondence.</li>
 </ul></div><div class="story-box"><h3>The Terms of the final order</h3><p>
 The final consent decree ordered that all inmates in the penitentiary on or at any point after June 12, 1980, would be subject to the terms of the decree. This meant that the Duran Decree changed life for subsequent inmates in the New Mexico prison system for the better. The decree did not apply to minimum-security prisons.
-  <ul>
-    <li>- Food services and nutrition</li>
-    <li> -Physical facilities and living conditions. </li>
-<li>- Medical and mental health care</li>
-<li>- Inmate correspondence and visitation</li>
-<li>- Access to legal resources.</li>
-<li>- Attorney visitation.</li>
-<li>- Other institutional practices affecting inmates' constitutional rights.</li>
-    <p><b>It is important to note that the riot did not result in the Duran Decree.  Duran was released from prison prior to the riot, and the decree was being worked on before the riot.</b></p>
-  </ul>
-</p></div>
-<div class="references">  <strong>References</strong>
+</p></div><h2 class="prison-section-heading">Afterwards</h2><div class="references">  <strong>References</strong>
   <p>
     Behnken, Brian D. <em>Brown and Blue</em>. University of North Carolina
     Press, 2025.
