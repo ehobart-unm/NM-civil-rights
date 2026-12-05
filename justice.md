@@ -24,15 +24,25 @@ thumbnail: /assets/images/trinity.jpg
     flex: 0 0 34px;
     color: var(--sage);
   }
+
+  /* Consistent body typography; captions and references retain their own styling. */
+  .justice-page p,
+  .justice-page li,
+  .justice-page .timeline-date,
+  .justice-page .timeline-content {
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .justice-page h2,
+  .justice-page h3 {
+    font-family: inherit;
+    line-height: 1.3;
+  }
 </style>
-<h3>New Mexico is home to over 2 million people, and the advocates profiled here work to make sure it stays as clean and healthy as possible for people and wildlife.</h3>{% include images/figure.html class="left" width="45%" caption="The Trinity site .016 seconds after detonation. Photograph courtesy of IEEE Spectrum." image-path="/assets/images/mushroom.jpg" %}
-<p>
-  The Trinity explosion was one example of the types of human-made
-  environmental disasters that befell New Mexico in the twentieth century.
-  On this page, we will explore four categories of disasters - all related
-  to human caused problems.
-</p>
-<div class="story-box">
+<div class="justice-page">
+<h3>New Mexico is home to over 2 million people, and the advocates profiled here work to make sure it stays as clean and healthy as possible for people and wildlife.</h3><div class="story-box">
   <h3>Environmental Justice Needs in New Mexico</h3>
   <ul style="list-style: none; padding-left: 0; margin: 0;">
     <li style="display: flex; align-items: center; gap: 14px; margin: 14px 0;">
@@ -75,7 +85,13 @@ thumbnail: /assets/images/trinity.jpg
         <span>Nuclear Waste Storage Site in New Mexico.</span>
       </a>
     </li>
-  </ul>
+  </ul>{% include images/figure.html class="left" width="45%" caption="The Trinity site .016 seconds after detonation. Photograph courtesy of IEEE Spectrum." image-path="/assets/images/mushroom.jpg" %}
+<p>
+  The Trinity explosion was one example of the types of human-made
+  environmental disasters that befell New Mexico in the twentieth century.
+  On this page, we will explore four categories of disasters - all related
+  to human caused problems.
+</p>
 </div><!-- NUCLEAR ENVIRONMENTAL JUSTICE --><div class="justice-unit">
   <h2 id="nuclear-justice" class="justice-section-heading">
     <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
@@ -684,3 +700,4 @@ thumbnail: /assets/images/trinity.jpg
     Next Page: Prisoner Rights &rarr;
   </a>
 </div>
+</div><!-- /.justice-page -->
