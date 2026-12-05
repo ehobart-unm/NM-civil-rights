@@ -40,6 +40,11 @@ thumbnail: /assets/images/trinity.jpg
     font-family: inherit;
     line-height: 1.3;
   }
+
+  /* Add a little breathing room between the Tina Cordova timeline text and photo. */
+  .justice-page .tina-cordova-description {
+    margin-bottom: 16px;
+  }
 </style>
 <div class="justice-page">
 <h3>New Mexico is home to over 2 million people, and the advocates profiled here work to make sure it stays as clean and healthy as possible for people and wildlife.</h3><div class="story-box">
@@ -85,14 +90,15 @@ thumbnail: /assets/images/trinity.jpg
         <span>Nuclear Waste Storage Site in New Mexico.</span>
       </a>
     </li>
-  </ul>{% include images/figure.html class="left" width="45%" caption="The Trinity site .016 seconds after detonation. Photograph courtesy of IEEE Spectrum." image-path="/assets/images/mushroom.jpg" %}
+  </ul>
+</div><!-- Environmental Justice Needs story box -->{% include images/figure.html class="left" width="45%" caption="The Trinity site .016 seconds after detonation. Photograph courtesy of IEEE Spectrum." image-path="/assets/images/mushroom.jpg" %}
 <p>
   The Trinity explosion was one example of the types of human-made
   environmental disasters that befell New Mexico in the twentieth century.
   On this page, we will explore four categories of disasters - all related
   to human caused problems.
 </p>
-</div><!-- NUCLEAR ENVIRONMENTAL JUSTICE --><div class="justice-unit">
+<!-- NUCLEAR ENVIRONMENTAL JUSTICE --><div class="justice-unit">
   <h2 id="nuclear-justice" class="justice-section-heading">
     <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="24" cy="24" r="4" />
@@ -136,7 +142,7 @@ thumbnail: /assets/images/trinity.jpg
     2005 — New Mexico
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content"><h3>Founding of the Tularosa Basin Downwinders Consortium</h3><p>
+  </div>  <div class="timeline-content"><h3>Founding of the Tularosa Basin Downwinders Consortium</h3><p class="tina-cordova-description">
   Tina Cordova and Fred Tyler founded the Tularosa Basin Downwinders
   Consortium in 2005 to advocate for people affected by radioactive
   fallout from the Trinity test.
