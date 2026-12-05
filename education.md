@@ -24,7 +24,7 @@ Education is a core tenet of our civil rights in New Mexico.  Without these pion
 %}
 
 <div class="story-box">
-  <h4>Adelita (Nina) Otero-Warren (1881-1965)</h4>
+  <h4>Adelina (Nina) Otero-Warren (1881-1965)</h4>
   <p>
     Nina Otero-Warren was an educator at heart who significantly improved education in Northern New Mexico.  She dedicated twelve years to working as the Superintendent of schools in Santa Fe.  As a progressive, she wanted to promote the identity of the New Mexican people.  She did this through educating the people by using local culture.
   </p>
