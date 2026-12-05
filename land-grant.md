@@ -35,6 +35,11 @@ thumbnail: /assets/images/Reies_Tijerina_1968_Edit.jpg
   font-size: 1.35rem;
   line-height: 1.3;
 }
+.land-grant-page .historical-timeline {
+  height: auto !important;
+  max-height: none !important;
+  overflow-y: hidden !important;
+}
 .land-grant-page .land-grant-continue {
   margin: 1.5rem auto 2rem;
   padding: 14px 18px;
@@ -55,8 +60,7 @@ thumbnail: /assets/images/Reies_Tijerina_1968_Edit.jpg
   justify-content: flex-end;
   width: 100%;
 }
-</style>The Land Grant Movement was initially led by the Alianza Federal de Mercedes, which was founded by Reies Tijerina.
-{: .land-grant-intro-heading}
+</style><h2 class="land-grant-section-heading land-grant-intro-heading">The Land Grant Movement was initially led by the Alianza Federal de Mercedes, which was founded by Reies Tijerina.</h2>
   <div class="story-box"><ul>
   <li>This aligns with the Spanish/Mexican approach to land ownership.</li>
   <li>This centers the land grant movement within the overall Chicanx Civil Rights Movement: the people were meant to work together as a community, not as individuals.</li>
@@ -69,8 +73,7 @@ thumbnail: /assets/images/Reies_Tijerina_1968_Edit.jpg
 image-width="100%"
 caption="A Pro-Tijerina sign"
 image-path="/assets/images/Tijerina-1967.jpg"
-%}
-  {% include images/figure.html
+%}  {% include images/figure.html
 image-width="100%"
 caption="Reies Tijerina being arrested"
 image-path="/assets/images/RLT-1967.jpg"
