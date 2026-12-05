@@ -25,7 +25,7 @@ thumbnail: /assets/images/trinity.jpg
     color: var(--sage);
   }
 </style>
-<h3>New Mexico is home to over 2 million people, and the advocates profiled here work to make sure it stays as clean and healthy as possible for people and wildlife.</h3>{% include images/figure.html class="left" width="45%" caption="The Trinity site .016 seconds after detonation. Photograph courtesy of IEEE Spectrum." image-path="/assets/images/mushroom.jpg" %}
+<h3>The New Mexico environment is home to over 2 million people, and these advocates work to make sure it stays as clean and healthy as possible for people and wildlife.</h3>{% include images/figure.html class="left" width="45%" caption="The Trinity site .016 seconds after detonation. Photograph courtesy of IEEE Spectrum." image-path="/assets/images/mushroom.jpg" %}
 <p>
   The Trinity explosion was one example of the types of human-made
   environmental disasters that befell New Mexico in the twentieth century.
@@ -76,6 +76,9 @@ thumbnail: /assets/images/trinity.jpg
       </a>
     </li>
   </ul>
+  <p style="text-align: right; font-size: 0.85em; margin: 12px 0 0;">
+    The icons and descriptions above are clickable.
+  </p>
 </div><!-- NUCLEAR ENVIRONMENTAL JUSTICE --><div class="justice-unit">
   <h2 id="nuclear-justice" class="justice-section-heading">
     <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
@@ -192,7 +195,7 @@ thumbnail: /assets/images/trinity.jpg
     August 5, 2015
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content"><h3>The Gold King Mine Spill</h3><p>
+  </div>  <div class="timeline-content" style="display: grid; grid-template-rows: 6em 11em 150px 4.5em auto; align-content: start;"><h3>The Gold King Mine Spill</h3><p>
   An EPA-led cleanup operation accidentally released approximately
   3 million gallons of contaminated mine water into Cement Creek,
   which flows into the Animas and San Juan Rivers.
@@ -221,16 +224,24 @@ thumbnail: /assets/images/trinity.jpg
 </div>
   </div>
 </article><!-- Kate Ferlic Lawsuit, 2018 -->
-<article class="timeline-event">  <time class="timeline-date" datetime="2018-04-04">
-    April 4, 2018
+<article class="timeline-event">  <time class="timeline-date" datetime="2018-04">
+    April and August 2018
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content"><h3>Kate Ferlic Files Lawsuit Against the EPA</h3>
-<p></p>
+  </div>  <div class="timeline-content" style="display: grid; grid-template-rows: 6em 11em 150px 4.5em auto; align-content: start;">
+<h3>Kate Ferlic Files Lawsuits</h3>
+<p>
+  In April 2018, Ferlic filed suit against the EPA and federal
+  government on behalf of New Mexico and the Navajo Nation.
+  On August 3, 2018, she filed a separate lawsuit on behalf of
+  roughly 300 Navajo Nation residents affected by the 2015
+  Gold King Mine spill.
+</p>
 <img
   src="{{ '/assets/images/ferlic.jpg' | relative_url }}"
   alt="Santa Fe attorney Kate Ferlic"
-  class="timeline-image">
+  class="timeline-image"
+  style="width: 100%; height: 150px; object-fit: contain;">
 <p class="timeline-image-caption">
   Photograph courtesy of
   <a href="https://newmexicowomen.org/our-board/kate-ferlic-2-224x300-2/"
@@ -253,7 +264,7 @@ thumbnail: /assets/images/trinity.jpg
     June 16, 2022
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content"><h3>New Mexico and Navajo Nation Reach Settlements</h3><p>
+  </div>  <div class="timeline-content" style="display: grid; grid-template-rows: 6em 11em 150px 4.5em auto; align-content: start;"><h3>New Mexico and Navajo Nation Reach Settlements</h3><p>
   New Mexico announced a $32 million settlement with the federal
   government over the Gold King Mine spill. The Navajo Nation
   separately reached a $31 million settlement.
@@ -298,12 +309,17 @@ thumbnail: /assets/images/trinity.jpg
     April 1970
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="display: grid; grid-template-rows: auto minmax(8em, max-content) 150px minmax(2.8em, max-content) auto;"><h3>Earth Day Comes to New Mexico</h3>
-<p></p>
+  </div>  <div class="timeline-content" style="display: grid; grid-template-rows: 6em 5.5em 150px 4.5em auto; align-content: start;"><h3>Earth Day Comes to New Mexico</h3>
+<p>
+  Arturo Sandoval, from northern New Mexico, was concerned about air
+  pollution, amongst other issues, and participated in the creation
+  of the first Earth Day.
+</p>
 <img
   src="{{ '/assets/images/sandoval.jpg' | relative_url }}"
   alt="Arturo Sandoval, New Mexico civil rights activist and Earth Day participant"
-  class="timeline-image">
+  class="timeline-image"
+  style="width: 100%; height: 150px; object-fit: contain;">
 <p class="timeline-image-caption">
   Sandoval, third from left, participated in Earth Day discussions in
   Washington, DC. Image courtesy of
@@ -325,14 +341,15 @@ thumbnail: /assets/images/trinity.jpg
     May 2023
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="display: grid; grid-template-rows: auto minmax(8em, max-content) 150px minmax(2.8em, max-content) auto;"><h3>Atencio v. State of New Mexico</h3><p>
+  </div>  <div class="timeline-content" style="display: grid; grid-template-rows: 6em 5.5em 150px 4.5em auto; align-content: start;"><h3>Atencio v. State of New Mexico</h3><p>
   The New Mexico Supreme Court agreed to hear the case, with oral
   arguments scheduled for December 2026.
 </p>
 <img
   src="{{ '/assets/images/Atencio.jpg' | relative_url }}"
   alt="Mario Atencio, plaintiff in a lawsuit concerning air quality and pollution in northwestern New Mexico"
-  class="timeline-image">
+  class="timeline-image"
+  style="width: 100%; height: 150px; object-fit: contain;">
 <p class="timeline-image-caption">
   Photograph courtesy of
   <a href="https://www.hcn.org/articles/western-climate-litigants-keep-fighting/"
@@ -355,14 +372,15 @@ thumbnail: /assets/images/trinity.jpg
     January 17, 2025
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="display: grid; grid-template-rows: auto minmax(8em, max-content) 150px minmax(2.8em, max-content) auto;"><h3>US Environmental Protection Agency (EPA) Opens an Investigation into Clean Air and Its Impact on Minority Groups</h3><p>
+  </div>  <div class="timeline-content" style="display: grid; grid-template-rows: 6em 5.5em 150px 4.5em auto; align-content: start;"><h3>US Environmental Protection Agency (EPA) Opens an Investigation into Clean Air and Its Impact on Minority Groups</h3><p>
   The Los Jardines Institute files a request with the EPA to examine
   Albuquerque air.
 </p>
 <img
   src="{{ '/assets/images/los_jardines.jpg' | relative_url }}"
   alt="Los Jardines Institute advocates examining air quality in Albuquerque"
-  class="timeline-image">
+  class="timeline-image"
+  style="width: 100%; height: 150px; object-fit: contain;">
 <p class="timeline-image-caption">
   Image courtesy of
   <a href="https://losjardinesinstitute.org/"
@@ -577,9 +595,6 @@ thumbnail: /assets/images/trinity.jpg
     </a>
   </p>
   <p>
-    Hobart, Eric. <em>The Tularosa Downwinders: Their Impact on New Mexico
-    Civil Rights</em>. Unpublished manuscript, 2026.
-  </p>  <p>
     High Country News. “Western Climate Litigants Keep Fighting.”
     <a href="https://www.hcn.org/articles/western-climate-litigants-keep-fighting/"
        target="_blank" rel="noopener noreferrer">
