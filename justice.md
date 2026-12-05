@@ -25,7 +25,7 @@ thumbnail: /assets/images/trinity.jpg
     color: var(--sage);
   }
 </style>
-<h3>The New Mexico environment is home to over 2 million people, and these advocates work to make sure it stays as clean and healthy as possible for people and wildlife.</h3>{% include images/figure.html class="left" width="45%" caption="The Trinity site .016 seconds after detonation. Photograph courtesy of IEEE Spectrum." image-path="/assets/images/mushroom.jpg" %}
+<h3>New Mexico is home to over 2 million people, and the advocates profiled here work to make sure it stays as clean and healthy as possible for people and wildlife.</h3>{% include images/figure.html class="left" width="45%" caption="The Trinity site .016 seconds after detonation. Photograph courtesy of IEEE Spectrum." image-path="/assets/images/mushroom.jpg" %}
 <p>
   The Trinity explosion was one example of the types of human-made
   environmental disasters that befell New Mexico in the twentieth century.
