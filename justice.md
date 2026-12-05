@@ -322,7 +322,7 @@ thumbnail: /assets/images/trinity.jpg
     April 1970
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content"><h3>Earth Day Comes to New Mexico</h3>
+  </div>  <div class="timeline-content" style="grid-template-rows: 5.2em 4.5em 150px 4.5em auto;"><h3>Earth Day Comes to New Mexico</h3>
 <p></p>
 <img
   src="{{ '/assets/images/sandoval.jpg' | relative_url }}"
@@ -349,7 +349,7 @@ thumbnail: /assets/images/trinity.jpg
     May 2023
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content"><h3>Atencio v. State of New Mexico</h3><p>
+  </div>  <div class="timeline-content" style="grid-template-rows: 5.2em 4.5em 150px 4.5em auto;"><h3>Atencio v. State of New Mexico</h3><p>
   The New Mexico Supreme Court agreed to hear the case, with oral
   arguments scheduled for December 2026.
 </p>
@@ -379,7 +379,7 @@ thumbnail: /assets/images/trinity.jpg
     January 17, 2025
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: auto 8em 150px 2.8em auto;"><h3>US Environmental Protection Agency (EPA) Opens an Investigation into Clean Air and Its Impact on Minority Groups</h3><p>
+  </div>  <div class="timeline-content" style="grid-template-rows: 5.2em 4.5em 150px 4.5em auto;"><h3>US Environmental Protection Agency (EPA) Opens an Investigation into Clean Air and Its Impact on Minority Groups</h3><p>
   The Los Jardines Institute files a request with the EPA to examine
   Albuquerque air.
 </p>
