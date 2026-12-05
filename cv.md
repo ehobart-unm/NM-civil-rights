@@ -330,7 +330,7 @@ His major concerns, as outlined in the complaint he filed, were:
   <li>Staffing was inadequate and insufficiently trained.</li>
   <li>Visitation and correspondence policies were unnecessarily harsh and restrictive, cutting off ties to friends and family.</li>
 </ul>
-</div><h2 class="prison-section-heading">The "Old Main" prison</h2><div class="story-box"><ul>
+</div><h2 class="prison-section-heading">The “Old Main” prison</h2><div class="story-box"><ul>
   <li>The prison was originally built in 1956 to replace the 1885 territorial prison. It was not expanded prior to Duran's arrival in 1976.</li>
   <li>In February 1980, the prison had a capacity of 850 prisoners, but it housed 1,100.</li>
 </ul><img
@@ -352,7 +352,7 @@ The partial consent decree was filed on April 18, 1979. Both Duran and the state
   <li>Inmates were no longer required to sign a waiver of their right to object to the opening of their mail or to take action to ensure DOC compliance with constitutional standards for correspondence.</li>
 </ul></div><div class="story-box"><h3>The Terms of the final order</h3><p>
 The final consent decree ordered that all inmates in the penitentiary on or at any point after June 12, 1980, would be subject to the terms of the decree. This meant that the Duran Decree changed life for subsequent inmates in the New Mexico prison system for the better. The decree did not apply to minimum-security prisons.
-</p></div><h2 class="prison-section-heading">Afterwards</h2><div class="references">  <strong>References</strong>
+</p></div><div class="references">  <strong>References</strong>
   <p>
     Behnken, Brian D. <em>Brown and Blue</em>. University of North Carolina
     Press, 2025.
