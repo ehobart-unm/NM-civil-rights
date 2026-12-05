@@ -87,6 +87,9 @@ thumbnail: /assets/images/trinity.jpg
       </a>
     </li>
   </ul>
+  <p style="text-align: right; font-size: 0.9em; font-style: italic; margin: 18px 0 0;">
+    The icons and descriptions above are clickable. Select one to jump to that section.
+  </p>
 </div><!-- Environmental Justice Needs story box -->{% include images/figure.html class="left" width="45%" caption="The Trinity site .016 seconds after detonation. Photograph courtesy of IEEE Spectrum." image-path="/assets/images/mushroom.jpg" %}
 <p>
   The Trinity explosion was one example of the types of human-made
@@ -210,7 +213,7 @@ thumbnail: /assets/images/trinity.jpg
     August 5, 2015
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 14em 150px 2.8em auto;"><h3>The Gold King Mine Spill</h3><p>
+  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 11em 150px 2.8em auto;"><h3>The Gold King Mine Spill</h3><p>
   An EPA-led cleanup operation accidentally released approximately
   3 million gallons of contaminated mine water into Cement Creek,
   which flows into the Animas and San Juan Rivers.
@@ -243,8 +246,11 @@ thumbnail: /assets/images/trinity.jpg
     April 4, 2018
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 14em 150px 2.8em auto;"><h3>Kate Ferlic Files Lawsuit Against the EPA</h3>
-<p></p>
+  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 11em 150px 2.8em auto;"><h3>Kate Ferlic Files Lawsuit Against the EPA</h3>
+<p>
+  Ferlic filed the 2015 Gold King Mine spill on August 3, 2018 on behalf
+  of roughly 300 Navajo Nation Residents.
+</p>
 <img
   src="{{ '/assets/images/ferlic.jpg' | relative_url }}"
   alt="Santa Fe attorney Kate Ferlic"
@@ -271,7 +277,7 @@ thumbnail: /assets/images/trinity.jpg
     June 16, 2022
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 14em 150px 2.8em auto;"><h3>New Mexico and Navajo Nation Reach Settlements</h3><p>
+  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 11em 150px 2.8em auto;"><h3>New Mexico and Navajo Nation Reach Settlements</h3><p>
   New Mexico announced a $32 million settlement with the federal
   government over the Gold King Mine spill. The Navajo Nation
   separately reached a $31 million settlement.
