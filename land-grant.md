@@ -9,15 +9,60 @@ summary: The Land Grant movement in New Mexico is best exemplified by Reies Lope
 thumbnail: /assets/images/Reies_Tijerina_1968_Edit.jpg
 ---
 ---
-
-## The Land Grant Movement was initially led by the Alianza Federal de Mercedes, which was founded by Reies Tijerina.
+<div class="land-grant-page">
+<style>
+.land-grant-page {
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.land-grant-page p,
+.land-grant-page li,
+.land-grant-page .timeline-content {
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.land-grant-page .land-grant-section-heading {
+  font-family: inherit;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  margin: 2rem 0 1.25rem;
+}
+.land-grant-page .land-grant-intro-heading {
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+.land-grant-page .land-grant-continue {
+  margin: 1.5rem auto 2rem;
+  padding: 14px 18px;
+  max-width: 760px;
+  border: 1.5px solid var(--sage);
+  border-radius: 4px;
+  text-align: center;
+  font-weight: 700;
+  background: var(--bg-card);
+}
+.land-grant-page .land-grant-continue a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.land-grant-page .page-navigation {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+</style>The Land Grant Movement was initially led by the Alianza Federal de Mercedes, which was founded by Reies Tijerina.
 {: .land-grant-intro-heading}
   <div class="story-box"><ul>
   <li>This aligns with the Spanish/Mexican approach to land ownership.</li>
   <li>This centers the land grant movement within the overall Chicanx Civil Rights Movement: the people were meant to work together as a community, not as individuals.</li>
   <li>The premise behind Tijerina's claim was the 1848 Treaty of Guadalupe Hidalgo, which ended the Mexican-American War. He argued that Mexican law recognized communal landholding and that the United States failed to uphold those rights after the treaty.</li>
-  <li>Importantly, the treaty did recognize property rights established under Mexican rule prior to the cession of the territory.</li>
   <li>Tijerina was sentenced to prison after the Echo Amphitheater fire. Upon his release, he was ineligible to lead the Alianza, which led to its deterioration</li>
+  <li>Importantly, the treaty did recognize property rights established under Mexican rule prior to the cession of the territory.</li>
 </ul>
 </div> <div class="equal-image-row">
   {% include images/figure.html
@@ -25,13 +70,17 @@ image-width="100%"
 caption="A Pro-Tijerina sign"
 image-path="/assets/images/Tijerina-1967.jpg"
 %}
-
   {% include images/figure.html
 image-width="100%"
 caption="Reies Tijerina being arrested"
 image-path="/assets/images/RLT-1967.jpg"
 %}
-</div><!--The `summary` and `thumbnail` fields in the front matter at the top of this file (between the `---` lines) control the card on your homepage. Update both when you update the page.-->Historical Timeline
+</div>
+<div class="land-grant-continue">
+  ↓ More to explore below: <a href="#historical-timeline">continue to the historical timeline and the stories that follow</a>.
+</div>
+<!--The `summary` and `thumbnail` fields in the front matter at the top of this file (between the `---` lines) control the card on your homepage. Update both when you update the page.-->
+<h2 id="historical-timeline" class="land-grant-section-heading">Historical Timeline</h2>
 <div class="historical-timeline"> <article class="timeline-event">
     <time class="timeline-date" datetime="1848-02-02">
       February 2, 1848
@@ -147,66 +196,49 @@ image-path="/assets/images/RLT-1967.jpg"
         Photo of La Tuna courtesy of Donald Watkins Facebook page
       </p>
     </div>
-  </article></div>How does the Land Grant Movement fit in the Civil Rights Picture?
-<div class="story-box-row">  <div class="story-box"><h3>Alianza Federal de Mercedes: Political and Historical Claims</h3>
-
-<p>
+  </article></div>
+<h2 class="land-grant-section-heading">How does the Land Grant Movement fit in the Civil Rights Picture?</h2>
+<div class="story-box-row">  <div class="story-box"><h3>Alianza Federal de Mercedes: Political and Historical Claims</h3><p>
   The Alianza Federal was the most well-known organization associated
   with the twentieth-century land grant movement. Despite Reies
   Tijerina's claims and actions, the Alianza did not bring a formal
   lawsuit seeking to establish its members' ownership of the historic
   land grants.
-</p>
-
-<p>
+</p><p>
   The legal status of many grants had already been the subject of
   extensive litigation, including the 1887 United States Supreme
   Court decision in the <em>Maxwell Land Grant Case</em>. However,
   that decision did not resolve every land-grant ownership dispute
   in New Mexico.
-</p>
-
-<p>
+</p><p>
   Tijerina's movement challenged the historical dispossession of
   communal lands and sought recognition of the collective rights
   of land-grant communities.
 </p>
-  </div>  <div class="story-box"><h3>Notable Court Cases</h3>
-
-<p>
+  </div>  <div class="story-box"><h3>Notable Court Cases</h3><p>
   In contrast to the Alianza's broader political objectives,
   <em>Apodaca v. Unknown Heirs of Following Persons Who Are
   Adjudged to Be Owners and Proprietors of the Tome Land Grant</em>
   (1982) addressed the legal rights of identifiable heirs and
   co-owners to proceeds from the sale of a particular land grant.
-</p>
-
-<p>
+</p><p>
   The New Mexico Supreme Court reaffirmed that the proceeds
   from the sale of the Tome Land Grant's common lands belonged
   to the rightful heirs and co-owners, rather than to individuals
   who had received payments through an invalid corporation.
-</p>
-
-<p>
+</p><p>
   Although the decision did not resolve every outstanding
   land-grant dispute, it demonstrated that legal avenues remained
   available to descendants seeking recognition of their inheritance
   rights and a more equitable distribution of proceeds from lands
   that had once belonged to their communities.
-</p>
-
-<p>
+</p><p>
   These cases illustrate the distinction between a broader
   movement for historical and collective justice and the
   individual legal claims that courts were prepared to adjudicate.
 </p>
-  </div> <div class="story-box"><h3>Other Important Activities in the Land Grant Movement</h3>
-
-<p>
-Another significant legal development occurred in Colorado with <em>Lobato v. Taylor</em> (2002), a case involving descendants of settlers on the Sangre de Cristo Land Grant. In 1960, private landowner Jack Taylor purchased approximately 77,000 acres of the grant's mountainous property and subsequently restricted local residents' access to the land. 
-
-  </p>  <p>The residents, whose families had traditionally used the property for grazing livestock, gathering firewood, and harvesting timber, challenged Taylor's restrictions in a lawsuit filed in 1981. In 2002, the Colorado Supreme Court recognized their rights to continue these traditional uses, relying on established property-law doctrines, including prescriptive easements, easements by estoppel, and easements arising from prior use. 
+  </div> <div class="story-box"><h3>Other Important Activities in the Land Grant Movement</h3><p>
+Another significant legal development occurred in Colorado with <em>Lobato v. Taylor</em> (2002), a case involving descendants of settlers on the Sangre de Cristo Land Grant. In 1960, private landowner Jack Taylor purchased approximately 77,000 acres of the grant's mountainous property and subsequently restricted local residents' access to the land.   </p>  <p>The residents, whose families had traditionally used the property for grazing livestock, gathering firewood, and harvesting timber, challenged Taylor's restrictions in a lawsuit filed in 1981. In 2002, the Colorado Supreme Court recognized their rights to continue these traditional uses, relying on established property-law doctrines, including prescriptive easements, easements by estoppel, and easements arising from prior use. 
   </p>  <p>
     Although the decision did not restore communal ownership of the land, it represented an important legal victory for descendants seeking recognition of rights inherited from the original settlers. Alongside <em>Apodaca v. Unknown Heirs </em>(1982), the case demonstrates that the consequences of historic land dispossession continued to generate legal disputes decades after the height of the twentieth-century land grant movement.
     </p>  </div></div><div class="references">  <strong>References</strong>
@@ -244,4 +276,6 @@ Another significant legal development occurred in Colorado with <em>Lobato v. Ta
   <a href="{{ '/educator-rights/' | relative_url }}" class="next-page-button">
     Next Page: Educator Rights →
   </a>
+</div>
+</div><!-- /.land-grant-page -->
 </div>
