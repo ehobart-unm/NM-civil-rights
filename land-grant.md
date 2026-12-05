@@ -9,7 +9,7 @@ summary: The Land Grant movement in New Mexico is best exemplified by Reies Lope
 thumbnail: /assets/images/Reies_Tijerina_1968_Edit.jpg
 ---
 ---
-<div class="land-grant-page">
+<div class="land-grant-page" markdown="1">
 <style>
 .land-grant-page {
   font-family: inherit;
@@ -278,4 +278,3 @@ Another significant legal development occurred in Colorado with <em>Lobato v. Ta
   </a>
 </div>
 </div><!-- /.land-grant-page -->
-</div>
