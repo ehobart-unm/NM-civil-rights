@@ -77,12 +77,7 @@ date: 2026-09-16
   Click on any of the tiles below to immerse yourself in the story of
   New Mexico Civil Rights.
 </p>
-  </div>  <img
-class="nm-flag"
-src="{{ '/assets/images/NM_flag.jpg' | relative_url }}"
-alt="New Mexico state flag"
-
-</div>
+  </div><img class="nm-flag" src="{{ '/assets/images/NM_flag.jpg' | relative_url }}" alt="New Mexico state flag"></div>
 # New Mexican Civil Rights in the 20th century
 {: style="text-align: center;"}<!--Your name, photo, bio, and links come from `_data/nav-profile.yml`, not from this file. Edit them there and this block updates.-->
 <!--To add a new card, create a new page and add those fields. To remove a card, delete `homepage: TRUE` from that page's front matter. To reorder cards, adjust the `position` values.-->{% assign essays = site.pages | where: "homepage", true %}
