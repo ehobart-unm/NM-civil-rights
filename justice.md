@@ -45,6 +45,11 @@ thumbnail: /assets/images/trinity.jpg
   .justice-page .tina-cordova-description {
     margin-bottom: 16px;
   }
+
+  /* Let this longer timeline description finish before the photograph begins. */
+  .justice-page .tina-cordova-event .timeline-content {
+    grid-template-rows: auto auto auto auto auto;
+  }
 </style>
 <div class="justice-page">
 <h3>New Mexico is home to over 2 million people, and the advocates profiled here work to make sure it stays as clean and healthy as possible for people and wildlife.</h3><div class="story-box">
@@ -138,7 +143,7 @@ thumbnail: /assets/images/trinity.jpg
 </div>
   </div>
 </article><!-- Tularosa Basin Downwinders Consortium, 2005 -->
-<article class="timeline-event">  <time class="timeline-date" datetime="2005">
+<article class="timeline-event tina-cordova-event">  <time class="timeline-date" datetime="2005">
     2005 — New Mexico
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
