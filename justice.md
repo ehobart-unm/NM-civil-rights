@@ -109,7 +109,7 @@ thumbnail: /assets/images/trinity.jpg
     July 16, 1945 — 5:46 a.m. Mountain War Time
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 9em 150px 2.8em auto;"><h3>The World Enters the Nuclear Age</h3>
+  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 12em 150px 2.8em auto;"><h3>The World Enters the Nuclear Age</h3>
 <p>Photo of the atomic bomb explosion at the Trinity site.</p><img
   src="{{ '/assets/images/trinity2.jpg' | relative_url }}"
   alt="The Trinity nuclear test explosion in New Mexico, July 16, 1945"
@@ -138,7 +138,7 @@ thumbnail: /assets/images/trinity.jpg
     2005 — New Mexico
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 9em 150px 2.8em auto;"><h3>Founding of the Tularosa Basin Downwinders Consortium</h3><p class="tina-cordova-description">
+  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 12em 150px 2.8em auto;"><h3>Founding of the Tularosa Basin Downwinders Consortium</h3><p class="tina-cordova-description">
   Tina Cordova and Fred Tyler founded the Tularosa Basin Downwinders
   Consortium in 2005 to advocate for people affected by radioactive
   fallout from the Trinity test.
@@ -170,7 +170,7 @@ thumbnail: /assets/images/trinity.jpg
     July 4, 2025 — RECA signed into law
   </time>  <div class="timeline-connector">
     <span class="timeline-marker"></span>
-  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 9em 150px 2.8em auto;"><h3>Passage of the RECA Act</h3><p>
+  </div>  <div class="timeline-content" style="grid-template-rows: 3.2em 12em 150px 2.8em auto;"><h3>Passage of the RECA Act</h3><p>
   Congress passed legislation reauthorizing and expanding the
   Radiation Exposure Compensation Act in 2025.
 </p>
